@@ -1,40 +1,8 @@
 {
-  "generatedAt": "2026-12-04T14:12:09.501Z",
+  "generatedAt": "2026-12-04T22:16:30.979Z",
   "source": "ctftime.org",
-  "count": 30,
+  "count": 28,
   "events": [
-    {
-      "id": "ctftime-3512",
-      "ctftimeId": 3512,
-      "title": "N0v4CTF 2026",
-      "start": "2026-11-27T17:00:00+00:00",
-      "finish": "2026-11-28T17:00:00+00:00",
-      "url": "https://n0v4ctf.devs.surf/",
-      "ctftimeUrl": "https://ctftime.org/event/3512/",
-      "logo": "https://ctftime.org//media/events/7b7122f8-2612-4678-b769-2d5ef3630813.png",
-      "format": "Jeopardy",
-      "weight": 0,
-      "location": "",
-      "description": "N0v4CTF 2026 is a free, 24-hour online Jeopardy-style Capture the Flag competition organized by NovaRun, open to teams and cybersecurity enthusiasts worldwide.\r\n\r\nChallenges cover Web Exploitation, Pwn (Binary Exploitation), Reverse Engineering, Cryptography, Digital Forensics, and Miscellaneous. Teams will investigate digital evidence, recover hidden messages, exploit vulnerabilities, and analyze unfamiliar programs. The challenge set includes both beginner-friendly puzzles and tougher problems for experienced players.\r\n\r\nTeams earn points by submitting correct flags, with a live scoreboard tracking rankings throughout the competition.\r\n\r\n[ SCHEDULE ]\r\n- Start: November 27, 2026, 17:00 UTC (November 28, 2026, 00:00 UTC+7 / ICT)\r\n- End: November 28, 2026, 17:00 UTC (November 29, 2026, 00:00 UTC+7 / ICT)\r\n\r\n[ OFFICIAL PRIZE SPONSOR: TRYHACKME ]\r\nN0v4CTF 2026 is proudly sponsored by TryHackMe (https://tryhackme.com) — a leading gamified cybersecurity training platform helping learners and professionals master real-world offensive and defensive security skills.\r\n\r\n[ PRIZE POOL ]\r\n- 1st Place: 2x 6-Month TryHackMe Premium Vouchers + Official Winner Certificates\r\n- 2nd Place: 2x 3-Month TryHackMe Premium Vouchers + Official Winner Certificates\r\n- 3rd Place: 2x 1-Month TryHackMe Premium Vouchers + Official Winner Certificates\r\n- Best Write-up Award: 1x 1-Month TryHackMe Premium Voucher\r\n\r\n(Note: Vouchers will be distributed within 5–7 days after the competition ends and Top 3 write-ups are verified.)\r\n\r\n[ LINKS & COMMUNITY ]\r\n- Official Website: https://n0v4ctf.devs.surf/\r\n- Discord Server: https://discord.gg/JAWpzjsNp",
-      "participants": 107,
-      "isCtftime": true
-    },
-    {
-      "id": "ctftime-3474",
-      "ctftimeId": 3474,
-      "title": "LakeCTF Quals 26-27",
-      "start": "2026-11-27T18:00:00+00:00",
-      "finish": "2026-11-28T18:00:00+00:00",
-      "url": "https://lakectf.epfl.ch/",
-      "ctftimeUrl": "https://ctftime.org/event/3474/",
-      "logo": null,
-      "format": "Jeopardy",
-      "weight": 45.76,
-      "location": "",
-      "description": "Qualifications for fifth edition of LakeCTF\r\n\r\nold discord server here for discussion: https://discord.gg/8FHmzT5aGM \r\n\r\nnew discord server in your invite email",
-      "participants": 148,
-      "isCtftime": true
-    },
     {
       "id": "ctftime-3485",
       "ctftimeId": 3485,
@@ -160,7 +128,7 @@
       "weight": 0,
       "location": "",
       "description": "x3CTF is a cute little jeopardy-style CTF with web, pwn, rev, crypto, and misc challs!\r\n\r\nx3CTF 2026 will run from Dec 4th 18:00 UTC until Dec 6th 18:00 UTC (48h). Be on the website a few minutes early for a fun surprise ^_^.",
-      "participants": 120,
+      "participants": 133,
       "isCtftime": true
     },
     {
@@ -176,7 +144,7 @@
       "weight": 79.51,
       "location": "",
       "description": "Team bi0s invites you to our prestigious bi0sCTF 2026, a premier hacking event designed for hackers of all generations. We are dedicated to crafting challenges that incorporate the latest vulnerabilities, responsibly pushing the boundaries of innovation to ensure a delightful and enriching experience for all participants.\r\n\r\nStay tuned for official updates by following us on https://twitter.com/teambi0s.",
-      "participants": 193,
+      "participants": 206,
       "isCtftime": true
     },
     {
@@ -192,7 +160,7 @@
       "weight": 0,
       "location": "",
       "description": "OpenPandora Arena's first public event. Story-driven jeopardy challenges built from real CTF war stories — crypto, forensics, reversing, web, pwn and misc. Teams of up to 6. New players welcome. Teams play at three levels — pure human, human-led with AI help, and fully AI-run — each level with its own records. No cash prizes this round — each level's winners take their category title, the record, and a certificate. Teams declare their level when they register so the fields stay honest. Only the house team plays outside the titles and the records. Hosted by the Little Hot Peppers on OpenPandora Arena.\r\n\r\nEvent Discord — join the OpenPandora Arena: https://discord.gg/Bw6W5kqCqC (announcements, team-finding, and support during the event).",
-      "participants": 20,
+      "participants": 24,
       "isCtftime": true
     },
     {
@@ -208,7 +176,7 @@
       "weight": 59,
       "location": "",
       "description": "niteCTF, hosted by Cryptonite, is designed to help students explore new & diverse areas of cybersecurity while providing a platform for experienced players to sharpen their skills. The CTF features a wide range of challenges spanning multiple domains including Hardware Security, Cryptography, Web Exploitation, Digital Forensics, Binary Exploitation, Reverse Engineering, and more!\r\n\r\nJoin the official discord for updates: https://discord.gg/jw8bdf3Hw4\r\n\r\n~ hosted by <a href=\"https://cryptonitemit.in\" target=\"_blank\">Cryptonite</a>\r\n\r\nIndustry Sponsor: <a href=\"https://hex-rays.com/\">Hex-Rays</a>\r\n\r\nInfra sponsored by <a href=\"https://goo.gle/ctfsponsorship\" target=\"_blank\">goo.gle/ctfsponsorship</a>",
-      "participants": 172,
+      "participants": 173,
       "isCtftime": true
     },
     {
@@ -224,7 +192,7 @@
       "weight": 0,
       "location": "",
       "description": "Hey! You there! Do you like programming? Do you like puzzles? Do you like... money?\r\n\r\nLeo's 20th Birthday Bash is a 24-hour online team contest that's competitive-programming-ish, CTF-ish, math-olympiad-ish, and puzzle-hunt-ish, all wrapped into one.\r\n\r\nThe contest runs on DMOJ, an online judge for competitive programming, and each team shares one DMOJ account to submit from. Teams can have 1 to 10 members (6 to 8 recommended).\r\n\r\nSome problems are CTF-ish, but DMOJ itself is not part of the contest, so please do not attack, probe, or abuse it. The people at DMOJ are hosting this for free >.<\r\n\r\nThis contest has no sponsors, so all the prize money is from yours truly ;)\r\n\r\nMake sure you've read all the rules (see the contest page). In particular, interactive generative AI is not allowed, because it is stinky.\r\n\r\nSee you there!",
-      "participants": 13,
+      "participants": 14,
       "isCtftime": true
     },
     {
@@ -256,7 +224,7 @@
       "weight": 22.9,
       "location": "",
       "description": "BSides Algiers 2026 CTF, a jeopardy-style CTF featuring intermediate to extreme challenges on reverse-engineering, binary exploitation, cryptography, web security and more.\r\n\r\nOrganized by Shellmates Club.\r\n\r\nInfra sponsored by https://goo.gle/ctfsponsorship\r\n\r\nNote: The CTF will be both onsite and online, but only Algerian teams can play onsite.",
-      "participants": 40,
+      "participants": 41,
       "isCtftime": true
     },
     {
@@ -320,7 +288,7 @@
       "weight": 77.38,
       "location": "",
       "description": "BackdoorCTF is the flagship event of InfoSecIITR.\r\n\r\nCategories will include Pwn, Rev, Web, Crypto, Forensics, Misc\r\n\r\nDiscord invite for the competition is https://discord.gg/chHtsSTQ2\r\n\r\nSupported by our Sponsors:\r\n\r\nInfra sponsored by <a href=\"https://goo.gle/ctfsponsorship\">goo.gle/ctfsponsorship</a>\r\n\r\nOther Sponsors for BackdoorCTF 2026 will be announced soon.\r\n\r\nHappy Hacking!",
-      "participants": 77,
+      "participants": 78,
       "isCtftime": true
     },
     {
@@ -336,7 +304,7 @@
       "weight": 0,
       "location": "",
       "description": "After coming together with an amazing run in 2026, the team at idktheflag is excited to announce our first, end of year CTF!\r\n\r\nCategories will include Crypto, Pwn, Rev, Forensics, OSINT and NOT Web (maybe)! \r\n\r\nWe've taken a lot of care to ensure each challenge we put out is original and not slopped with AI. Likewise, we will take a stance against fully autonomous teams in the interest of promoting human ingenuity and creativity.\r\n\r\nNo team size limit. ",
-      "participants": 14,
+      "participants": 15,
       "isCtftime": true
     },
     {
@@ -384,7 +352,7 @@
       "weight": 0,
       "location": "",
       "description": "THE FINAL EXPLOIT CTF 2026\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n$3,000,000+ IN VOUCHERS & REWARDS\r\n\r\nAiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n• $3 MILLION+ in exclusive rewards.\r\n• 45+ global sponsors and industry leaders.\r\n• 48 hours of real-world cybersecurity challenges.\r\n• 70 teams advancing to the Grand Final in Jordan.\r\n• Exclusive rewards beyond the winning teams.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n100% FREE • ONLINE • WORLDWIDE\r\n\r\nDecember 29–31, 2026\r\n\r\nREGISTER NOW: https://voidteamjo.com/\r\n\r\nDiscord: https://discord.gg/teamvoid\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nDon't just compete. Make history.",
-      "participants": 26,
+      "participants": 27,
       "isCtftime": true
     },
     {
@@ -400,7 +368,7 @@
       "weight": 25,
       "location": "",
       "description": "GaianSpace CTF, hosted by GaianSpace!\r\nChallenges to secure ground and space systems through Web, Pwn, Forensics, Reverse, Network, Crypto and more.\r\nVaried difficulties ensure fun for all skill levels. Hack the cosmos with us!\r\n\r\nLocation: Online\r\nEvent format: Jeopardy\r\n\r\nEvent start datetime: 2027.01.02 6:00pm (UTC)\r\nEvent finish datetime: 2027.01.03 6:00pm (UTC)\r\nDuration: 24 hours\r\n\r\nPrizes: 1st Place, 2nd Place, 3rd Place, Write-up Prizes",
-      "participants": 3,
+      "participants": 4,
       "isCtftime": true
     },
     {
@@ -416,7 +384,7 @@
       "weight": 50,
       "location": "",
       "description": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc.\r\n\r\nJoin the event discord server: https://discord.gg/4mQP8Tk3JE",
-      "participants": 1,
+      "participants": 2,
       "isCtftime": true
     },
     {
