@@ -1,24 +1,8 @@
 {
-  "generatedAt": "2026-12-04T03:49:28.762Z",
+  "generatedAt": "2026-12-04T14:12:09.501Z",
   "source": "ctftime.org",
   "count": 30,
   "events": [
-    {
-      "id": "ctftime-3502",
-      "ctftimeId": 3502,
-      "title": "RedReaper CTF",
-      "start": "2026-11-27T11:00:00+00:00",
-      "finish": "2026-11-27T19:00:00+00:00",
-      "url": "https://qualification.redx.site/",
-      "ctftimeUrl": "https://ctftime.org/event/3502/",
-      "logo": "https://ctftime.org//media/events/Gemini_Generated_Image_ayukqbayukqbayuk.jpg",
-      "format": "Jeopardy",
-      "weight": 0,
-      "location": "",
-      "description": "RedReaper CTF\r\n\r\nWelcome to RedReaper CTF, a cybersecurity Capture The Flag competition organized by RedX & Reaper \r\n\r\nEnter a dark world of cybersecurity challenges, where technical knowledge, creativity, and problem-solving skills will determine who survives the hunt.\r\n\r\nTest your skills across multiple cybersecurity domains, solve challenges, uncover hidden flags, and compete against other participants.\r\n\r\nChallenge Categories\r\n- Forensics\r\n- Crypto\r\n- Misc\r\n- Reverse Engineering\r\n- Web\r\n- AI Hacking\r\n- Pwn\r\n- OSINT\r\n- Automation\r\n\r\nEvent Information\r\n- Organizer: RedX & Reaper \r\n- Official Website: https://qualification.redx.site/\r\n- social Media: https://qualification.redx.site/socials\r\n- RedX Platform: https://redx.site\r\n\r\n\r\nSharpen your skills, trust your knowledge, and prepare for the hunt.\r\n\r\nThe Reaper is waiting.",
-      "participants": 126,
-      "isCtftime": true
-    },
     {
       "id": "ctftime-3512",
       "ctftimeId": 3512,
@@ -160,7 +144,7 @@
       "weight": 0,
       "location": "",
       "description": "TUCTF26 is a Capture the Flag competition hosted by the CTF club at the University of Tulsa designed for a range of skill levels for teams that want to build their experience. We offer Web, Forensics, Crypto, Reverse Engineering, and Miscellanous based challenges. If you have any questions you can contact us through our Discord: https://discord.gg/Q35eWhHsw",
-      "participants": 163,
+      "participants": 174,
       "isCtftime": true
     },
     {
@@ -176,7 +160,7 @@
       "weight": 0,
       "location": "",
       "description": "x3CTF is a cute little jeopardy-style CTF with web, pwn, rev, crypto, and misc challs!\r\n\r\nx3CTF 2026 will run from Dec 4th 18:00 UTC until Dec 6th 18:00 UTC (48h). Be on the website a few minutes early for a fun surprise ^_^.",
-      "participants": 108,
+      "participants": 120,
       "isCtftime": true
     },
     {
@@ -192,7 +176,7 @@
       "weight": 79.51,
       "location": "",
       "description": "Team bi0s invites you to our prestigious bi0sCTF 2026, a premier hacking event designed for hackers of all generations. We are dedicated to crafting challenges that incorporate the latest vulnerabilities, responsibly pushing the boundaries of innovation to ensure a delightful and enriching experience for all participants.\r\n\r\nStay tuned for official updates by following us on https://twitter.com/teambi0s.",
-      "participants": 177,
+      "participants": 193,
       "isCtftime": true
     },
     {
@@ -208,7 +192,7 @@
       "weight": 0,
       "location": "",
       "description": "OpenPandora Arena's first public event. Story-driven jeopardy challenges built from real CTF war stories — crypto, forensics, reversing, web, pwn and misc. Teams of up to 6. New players welcome. Teams play at three levels — pure human, human-led with AI help, and fully AI-run — each level with its own records. No cash prizes this round — each level's winners take their category title, the record, and a certificate. Teams declare their level when they register so the fields stay honest. Only the house team plays outside the titles and the records. Hosted by the Little Hot Peppers on OpenPandora Arena.\r\n\r\nEvent Discord — join the OpenPandora Arena: https://discord.gg/Bw6W5kqCqC (announcements, team-finding, and support during the event).",
-      "participants": 15,
+      "participants": 20,
       "isCtftime": true
     },
     {
@@ -224,7 +208,7 @@
       "weight": 59,
       "location": "",
       "description": "niteCTF, hosted by Cryptonite, is designed to help students explore new & diverse areas of cybersecurity while providing a platform for experienced players to sharpen their skills. The CTF features a wide range of challenges spanning multiple domains including Hardware Security, Cryptography, Web Exploitation, Digital Forensics, Binary Exploitation, Reverse Engineering, and more!\r\n\r\nJoin the official discord for updates: https://discord.gg/jw8bdf3Hw4\r\n\r\n~ hosted by <a href=\"https://cryptonitemit.in\" target=\"_blank\">Cryptonite</a>\r\n\r\nIndustry Sponsor: <a href=\"https://hex-rays.com/\">Hex-Rays</a>\r\n\r\nInfra sponsored by <a href=\"https://goo.gle/ctfsponsorship\" target=\"_blank\">goo.gle/ctfsponsorship</a>",
-      "participants": 167,
+      "participants": 172,
       "isCtftime": true
     },
     {
@@ -240,7 +224,7 @@
       "weight": 0,
       "location": "",
       "description": "Hey! You there! Do you like programming? Do you like puzzles? Do you like... money?\r\n\r\nLeo's 20th Birthday Bash is a 24-hour online team contest that's competitive-programming-ish, CTF-ish, math-olympiad-ish, and puzzle-hunt-ish, all wrapped into one.\r\n\r\nThe contest runs on DMOJ, an online judge for competitive programming, and each team shares one DMOJ account to submit from. Teams can have 1 to 10 members (6 to 8 recommended).\r\n\r\nSome problems are CTF-ish, but DMOJ itself is not part of the contest, so please do not attack, probe, or abuse it. The people at DMOJ are hosting this for free >.<\r\n\r\nThis contest has no sponsors, so all the prize money is from yours truly ;)\r\n\r\nMake sure you've read all the rules (see the contest page). In particular, interactive generative AI is not allowed, because it is stinky.\r\n\r\nSee you there!",
-      "participants": 12,
+      "participants": 13,
       "isCtftime": true
     },
     {
@@ -256,7 +240,7 @@
       "weight": 0,
       "location": "France, Gennevilliers",
       "description": "# OTERIA Cyber ​​Cup #4\r\n\r\nRejoignez-nous le 12 décembre 2026 pour la quatrième édition de l'OTERIA Cyber ​​Cup, une compétition de type « Capture The Flag » (CTF) destinée aux étudiants, organisée par l'OTERIA Cyber ​​School à Gennevilliers, en France.\r\n\r\nDétails de l'événement\r\n- Date : 12 décembre 2026\r\n- Lieu : OTERIA Cyber ​​School, 1 Rue du 19 Mars 1962, 92230 Gennevilliers, France\r\n- Format : CTF de type « Jeopardy » (à confirmer)\r\n- Durée : 6 heures\r\n- Participation : Gratuite\r\n- Éligibilité : Étudiants, du lycée jusqu'au niveau Master (Bac à Bac+5)\r\n- Taille des équipes : 4 étudiants par équipe\r\n- Défis : 5 catégories d'épreuves et 25 « flags » (drapeaux) à trouver\r\n\r\nLa compétition est ouverte aussi bien aux débutants qu'aux joueurs expérimentés ; les défis sont conçus pour s'adapter à différents niveaux de compétence.\r\n\r\nRécompenses\r\n- 1re place : 500 € et des goodies\r\n- 2e place : 300 € et des goodies\r\n- 3e place : 150 € et des goodies\r\n\r\nLes membres des 10 meilleures équipes pourront également bénéficier d'un accès direct à un entretien d'admission chez OTERIA, sans avoir à passer le test technique (sous réserve des règles officielles de la compétition).\r\n\r\nInscription : https://www.oteria-cyber-cup.fr/inscription\r\n\r\nSite officiel : https://www.oteria-cyber-cup.fr/\r\n\r\nOrganisé par l'OTERIA Cyber ​​School.",
-      "participants": 7,
+      "participants": 8,
       "isCtftime": true
     },
     {
@@ -272,7 +256,7 @@
       "weight": 22.9,
       "location": "",
       "description": "BSides Algiers 2026 CTF, a jeopardy-style CTF featuring intermediate to extreme challenges on reverse-engineering, binary exploitation, cryptography, web security and more.\r\n\r\nOrganized by Shellmates Club.\r\n\r\nInfra sponsored by https://goo.gle/ctfsponsorship\r\n\r\nNote: The CTF will be both onsite and online, but only Algerian teams can play onsite.",
-      "participants": 39,
+      "participants": 40,
       "isCtftime": true
     },
     {
@@ -336,7 +320,7 @@
       "weight": 77.38,
       "location": "",
       "description": "BackdoorCTF is the flagship event of InfoSecIITR.\r\n\r\nCategories will include Pwn, Rev, Web, Crypto, Forensics, Misc\r\n\r\nDiscord invite for the competition is https://discord.gg/chHtsSTQ2\r\n\r\nSupported by our Sponsors:\r\n\r\nInfra sponsored by <a href=\"https://goo.gle/ctfsponsorship\">goo.gle/ctfsponsorship</a>\r\n\r\nOther Sponsors for BackdoorCTF 2026 will be announced soon.\r\n\r\nHappy Hacking!",
-      "participants": 76,
+      "participants": 77,
       "isCtftime": true
     },
     {
@@ -352,7 +336,7 @@
       "weight": 0,
       "location": "",
       "description": "After coming together with an amazing run in 2026, the team at idktheflag is excited to announce our first, end of year CTF!\r\n\r\nCategories will include Crypto, Pwn, Rev, Forensics, OSINT and NOT Web (maybe)! \r\n\r\nWe've taken a lot of care to ensure each challenge we put out is original and not slopped with AI. Likewise, we will take a stance against fully autonomous teams in the interest of promoting human ingenuity and creativity.\r\n\r\nNo team size limit. ",
-      "participants": 13,
+      "participants": 14,
       "isCtftime": true
     },
     {
@@ -384,7 +368,7 @@
       "weight": 0,
       "location": "",
       "description": "",
-      "participants": 6,
+      "participants": 7,
       "isCtftime": true
     },
     {
@@ -400,7 +384,7 @@
       "weight": 0,
       "location": "",
       "description": "THE FINAL EXPLOIT CTF 2026\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n$3,000,000+ IN VOUCHERS & REWARDS\r\n\r\nAiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n• $3 MILLION+ in exclusive rewards.\r\n• 45+ global sponsors and industry leaders.\r\n• 48 hours of real-world cybersecurity challenges.\r\n• 70 teams advancing to the Grand Final in Jordan.\r\n• Exclusive rewards beyond the winning teams.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n100% FREE • ONLINE • WORLDWIDE\r\n\r\nDecember 29–31, 2026\r\n\r\nREGISTER NOW: https://voidteamjo.com/\r\n\r\nDiscord: https://discord.gg/teamvoid\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nDon't just compete. Make history.",
-      "participants": 25,
+      "participants": 26,
       "isCtftime": true
     },
     {
@@ -416,7 +400,7 @@
       "weight": 25,
       "location": "",
       "description": "GaianSpace CTF, hosted by GaianSpace!\r\nChallenges to secure ground and space systems through Web, Pwn, Forensics, Reverse, Network, Crypto and more.\r\nVaried difficulties ensure fun for all skill levels. Hack the cosmos with us!\r\n\r\nLocation: Online\r\nEvent format: Jeopardy\r\n\r\nEvent start datetime: 2027.01.02 6:00pm (UTC)\r\nEvent finish datetime: 2027.01.03 6:00pm (UTC)\r\nDuration: 24 hours\r\n\r\nPrizes: 1st Place, 2nd Place, 3rd Place, Write-up Prizes",
-      "participants": 2,
+      "participants": 3,
       "isCtftime": true
     },
     {
@@ -432,6 +416,22 @@
       "weight": 50,
       "location": "",
       "description": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc.\r\n\r\nJoin the event discord server: https://discord.gg/4mQP8Tk3JE",
+      "participants": 1,
+      "isCtftime": true
+    },
+    {
+      "id": "ctftime-3530",
+      "ctftimeId": 3530,
+      "title": "Rawstrix CTF 2027",
+      "start": "2027-01-26T04:30:00+00:00",
+      "finish": "2027-01-27T04:30:00+00:00",
+      "url": "https://rawstrix.com/ctf/",
+      "ctftimeUrl": "https://ctftime.org/event/3530/",
+      "logo": "https://ctftime.org//media/events/rawstrix-app-icon-dark-square-1024_3.png",
+      "format": "Jeopardy",
+      "weight": 0,
+      "location": "",
+      "description": "Rawstrix CTF 2027, Republic Day Edition: a free, international, 24-hour online Jeopardy CTF marking India's 78th Republic Day, organised by Rawstrix (RAWSTRIX PRIVATE LIMITED), Ahmedabad, India.\r\n\r\nOpen to players from every country, solo or in teams of up to 4. Categories: web, pwn, crypto, reverse engineering, forensics, OSINT and misc, from entry level to hard. All challenges are written and tested in house and hosted on our own platform, ctf.rawstrix.com, with dynamic scoring.\r\n\r\nRegistration (free): https://rawstrix.com/ctf/ until 24 January 2027, 23:59 IST (18:29 UTC). Only registered players can sign in to the platform.\r\n\r\nSponsors: Altered Security (Prize Partner). More sponsors will be listed on the event page as they confirm.\r\n\r\nRules: https://rawstrix.com/ctf/#rules\r\nContact: contact@rawstrix.com | https://t.me/rawstrix",
       "participants": 0,
       "isCtftime": true
     },
