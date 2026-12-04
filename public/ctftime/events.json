@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T01:27:57.706Z",
+  "generatedAt": "2026-12-04T03:49:28.762Z",
   "source": "ctftime.org",
-  "count": 29,
+  "count": 30,
   "events": [
     {
       "id": "ctftime-3502",
@@ -160,7 +160,7 @@
       "weight": 0,
       "location": "",
       "description": "TUCTF26 is a Capture the Flag competition hosted by the CTF club at the University of Tulsa designed for a range of skill levels for teams that want to build their experience. We offer Web, Forensics, Crypto, Reverse Engineering, and Miscellanous based challenges. If you have any questions you can contact us through our Discord: https://discord.gg/Q35eWhHsw",
-      "participants": 126,
+      "participants": 163,
       "isCtftime": true
     },
     {
@@ -176,7 +176,7 @@
       "weight": 0,
       "location": "",
       "description": "x3CTF is a cute little jeopardy-style CTF with web, pwn, rev, crypto, and misc challs!\r\n\r\nx3CTF 2026 will run from Dec 4th 18:00 UTC until Dec 6th 18:00 UTC (48h). Be on the website a few minutes early for a fun surprise ^_^.",
-      "participants": 89,
+      "participants": 108,
       "isCtftime": true
     },
     {
@@ -192,7 +192,7 @@
       "weight": 79.51,
       "location": "",
       "description": "Team bi0s invites you to our prestigious bi0sCTF 2026, a premier hacking event designed for hackers of all generations. We are dedicated to crafting challenges that incorporate the latest vulnerabilities, responsibly pushing the boundaries of innovation to ensure a delightful and enriching experience for all participants.\r\n\r\nStay tuned for official updates by following us on https://twitter.com/teambi0s.",
-      "participants": 151,
+      "participants": 177,
       "isCtftime": true
     },
     {
@@ -207,8 +207,8 @@
       "format": "Jeopardy",
       "weight": 0,
       "location": "",
-      "description": "OpenPandora Arena's first public event. Story-driven jeopardy challenges built from real CTF war stories — crypto, forensics, reversing, web, misc and OSINT. Teams of up to 6. New players welcome. Teams play at three levels — pure human, human-led with AI help, and fully AI-run — each level with its own records, and every level's winners earn the same prizes. Teams declare their level when they register so the fields stay honest. Only the house team plays outside the prizes and the records. Hosted by the Little Hot Peppers on OpenPandora Arena.",
-      "participants": 10,
+      "description": "OpenPandora Arena's first public event. Story-driven jeopardy challenges built from real CTF war stories — crypto, forensics, reversing, web, pwn and misc. Teams of up to 6. New players welcome. Teams play at three levels — pure human, human-led with AI help, and fully AI-run — each level with its own records. No cash prizes this round — each level's winners take their category title, the record, and a certificate. Teams declare their level when they register so the fields stay honest. Only the house team plays outside the titles and the records. Hosted by the Little Hot Peppers on OpenPandora Arena.\r\n\r\nEvent Discord — join the OpenPandora Arena: https://discord.gg/Bw6W5kqCqC (announcements, team-finding, and support during the event).",
+      "participants": 15,
       "isCtftime": true
     },
     {
@@ -224,7 +224,7 @@
       "weight": 59,
       "location": "",
       "description": "niteCTF, hosted by Cryptonite, is designed to help students explore new & diverse areas of cybersecurity while providing a platform for experienced players to sharpen their skills. The CTF features a wide range of challenges spanning multiple domains including Hardware Security, Cryptography, Web Exploitation, Digital Forensics, Binary Exploitation, Reverse Engineering, and more!\r\n\r\nJoin the official discord for updates: https://discord.gg/jw8bdf3Hw4\r\n\r\n~ hosted by <a href=\"https://cryptonitemit.in\" target=\"_blank\">Cryptonite</a>\r\n\r\nIndustry Sponsor: <a href=\"https://hex-rays.com/\">Hex-Rays</a>\r\n\r\nInfra sponsored by <a href=\"https://goo.gle/ctfsponsorship\" target=\"_blank\">goo.gle/ctfsponsorship</a>",
-      "participants": 160,
+      "participants": 167,
       "isCtftime": true
     },
     {
@@ -272,7 +272,23 @@
       "weight": 22.9,
       "location": "",
       "description": "BSides Algiers 2026 CTF, a jeopardy-style CTF featuring intermediate to extreme challenges on reverse-engineering, binary exploitation, cryptography, web security and more.\r\n\r\nOrganized by Shellmates Club.\r\n\r\nInfra sponsored by https://goo.gle/ctfsponsorship\r\n\r\nNote: The CTF will be both onsite and online, but only Algerian teams can play onsite.",
-      "participants": 38,
+      "participants": 39,
+      "isCtftime": true
+    },
+    {
+      "id": "ctftime-3523",
+      "ctftimeId": 3523,
+      "title": "Root the Night: OffSec Dubai Chapter CTF 2026",
+      "start": "2026-12-18T14:00:00+00:00",
+      "finish": "2026-12-18T16:00:00+00:00",
+      "url": "https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105",
+      "ctftimeUrl": "https://ctftime.org/event/3523/",
+      "logo": "https://ctftime.org//media/events/2352090.png",
+      "format": "Jeopardy",
+      "weight": 0,
+      "location": "UAE, Dubai",
+      "description": "Root the Night is a two-hour, on-site team CTF hosted by the OffSec UAE Chapter as part of our community night in Dubai. It is open to all skill levels, whether you're working toward your first OffSec certification or already have a few.\r\n\r\nFormat\r\nTeams of up to 3 members get five boot2root machines ranging from Easy to Hard, all going live at 6:00 PM GST. Each machine has a user flag (initial access) and a root flag (full compromise), scored separately, so every bit of progress counts toward the leaderboard.\r\n\r\nAreas covered\r\n- Enumeration and reconnaissance\r\n- Web application exploitation\r\n- Linux and Windows privilege escalation\r\n- Active Directory\r\n\r\nRules\r\nThe use of AI tools (ChatGPT, Claude, Copilot or any other LLM) is strictly banned. Teams found using AI will be disqualified.\r\n\r\nEvent details\r\nDate: 18 December 2026\r\nDoors open: 5:45 PM GST, CTF runs 6:00 PM to 8:00 PM GST, event ends 8:30 PM GST\r\nVenue: in5 Tech, King Salman Bin Abdulaziz Al Saud St, near the Tram Station and Al Sufouh, Dubai, UAE",
+      "participants": 0,
       "isCtftime": true
     },
     {
@@ -287,7 +303,7 @@
       "format": "Jeopardy",
       "weight": 0,
       "location": "INSAT University, Tunis, Tunisia",
-      "description": "Securinets CTF Finals 2026 is the on-site final of the Securinets CTF Quals, organized by Securinets INSAT, Tunisia's first cybersecurity association (founded 2003). The top teams from Securinets CTF Quals 2026 compete in person at INSAT, Tunis, on December 19–20, 2026.\r\n\r\nSponsored by Altered Security, TryHackMe, Hex-Rays, .xyz, CyberDefenders, Hackviser and No Starch Press, with the support of our partner companies.",
+      "description": "Securinets CTF Finals 2026 is the on-site final of Securinets CTF, organized by Securinets INSAT, Tunisia's first cybersecurity association (founded in 2003). It takes place at INSAT, Tunis, on December 19–20, 2026.\r\n\r\n20 teams of 4 players qualified from Securinets CTF Quals 2026: the top 10 of the MENA bracket and the top 10 of the international bracket. The quals, held online on October 17–18, 2026, gathered 2,715 players in 1,072 teams from 88 countries.\r\n\r\nFormat: this year's finals come with a brand-new format. We are keeping the details under wraps for now, so stay tuned!\r\n\r\nSponsored by ITVT, Yogosha, Hex-Rays, VamiSec, Altered Security, CyberDefenders, Hackviser, No Starch Press, .xyz, Orange Tunisie, TryHackMe and Caido.\r\n\r\nMore information: https://ctf.securinets.tn",
       "participants": 0,
       "isCtftime": true
     },
@@ -319,7 +335,7 @@
       "format": "Jeopardy",
       "weight": 77.38,
       "location": "",
-      "description": "BackdoorCTF is the flagship event of InfoSecIITR.\r\n\r\nCategories will include Pwn, Rev, Web, Crypto, Forensics, Misc\r\n\r\nDiscord invite for the competition is https://discord.gg/chHtsSTQ2\r\n\r\nSupported by our Sponsors:\r\n\r\nInfrastructure Sponsored by: \r\n- Google Cloud (https://goo.gle/ctfsponsorship)\r\n\r\nOther Sponsors for BackdoorCTF 2026 will be announced soon.\r\n\r\nHappy Hacking!",
+      "description": "BackdoorCTF is the flagship event of InfoSecIITR.\r\n\r\nCategories will include Pwn, Rev, Web, Crypto, Forensics, Misc\r\n\r\nDiscord invite for the competition is https://discord.gg/chHtsSTQ2\r\n\r\nSupported by our Sponsors:\r\n\r\nInfra sponsored by <a href=\"https://goo.gle/ctfsponsorship\">goo.gle/ctfsponsorship</a>\r\n\r\nOther Sponsors for BackdoorCTF 2026 will be announced soon.\r\n\r\nHappy Hacking!",
       "participants": 76,
       "isCtftime": true
     },
@@ -336,7 +352,7 @@
       "weight": 0,
       "location": "",
       "description": "After coming together with an amazing run in 2026, the team at idktheflag is excited to announce our first, end of year CTF!\r\n\r\nCategories will include Crypto, Pwn, Rev, Forensics, OSINT and NOT Web (maybe)! \r\n\r\nWe've taken a lot of care to ensure each challenge we put out is original and not slopped with AI. Likewise, we will take a stance against fully autonomous teams in the interest of promoting human ingenuity and creativity.\r\n\r\nNo team size limit. ",
-      "participants": 11,
+      "participants": 13,
       "isCtftime": true
     },
     {
@@ -368,13 +384,13 @@
       "weight": 0,
       "location": "",
       "description": "",
-      "participants": 5,
+      "participants": 6,
       "isCtftime": true
     },
     {
       "id": "ctftime-3511",
       "ctftimeId": 3511,
-      "title": "THE FINAL EXPLOIT CTF 2026—QUALIFIERS",
+      "title": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS",
       "start": "2026-12-29T12:00:00+00:00",
       "finish": "2026-12-31T12:00:00+00:00",
       "url": "https://voidteamjo.com/",
@@ -384,7 +400,7 @@
       "weight": 0,
       "location": "",
       "description": "THE FINAL EXPLOIT CTF 2026\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n$3,000,000+ IN VOUCHERS & REWARDS\r\n\r\nAiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n• $3 MILLION+ in exclusive rewards.\r\n• 45+ global sponsors and industry leaders.\r\n• 48 hours of real-world cybersecurity challenges.\r\n• 70 teams advancing to the Grand Final in Jordan.\r\n• Exclusive rewards beyond the winning teams.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n100% FREE • ONLINE • WORLDWIDE\r\n\r\nDecember 29–31, 2026\r\n\r\nREGISTER NOW: https://voidteamjo.com/\r\n\r\nDiscord: https://discord.gg/teamvoid\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nDon't just compete. Make history.",
-      "participants": 23,
+      "participants": 25,
       "isCtftime": true
     },
     {
@@ -432,7 +448,7 @@
       "weight": 75.96,
       "location": "",
       "description": "LA CTF is an annual Capture the Flag (CTF) competition hosted by ACM Cyber at UCLA and its CTF team, Psi Beta Rho. LA CTF has challenges for all skill levels, whether you're tackling your first exploit or have professional cybersecurity experience.\r\n\r\nThe event will feature a jeopardy-style CTF competition, talks from cybersecurity professionals, and (for in-person attendees) food, merch, and fun side events. If you are interested in attending, join the Discord to stay up to date with the latest information!\r\n\r\nDiscord: https://lac.tf/discord\r\n\r\nChallenge archive can be found here: https://github.com/uclaacm/lactf-archive",
-      "participants": 0,
+      "participants": 1,
       "isCtftime": true
     },
     {
