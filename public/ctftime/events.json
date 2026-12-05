@@ -1,24 +1,8 @@
 {
-  "generatedAt": "2026-12-04T22:16:30.979Z",
+  "generatedAt": "2026-12-05T05:39:34.394Z",
   "source": "ctftime.org",
-  "count": 28,
+  "count": 27,
   "events": [
-    {
-      "id": "ctftime-3485",
-      "ctftimeId": 3485,
-      "title": "L3m0n CTF 2026 (Quals)",
-      "start": "2026-11-28T04:30:00+00:00",
-      "finish": "2026-11-28T16:30:00+00:00",
-      "url": "https://l3m0nctf.xyz/",
-      "ctftimeUrl": "https://ctftime.org/event/3485/",
-      "logo": "https://ctftime.org//media/events/logo_4.jpeg",
-      "format": "Jeopardy",
-      "weight": 0,
-      "location": "",
-      "description": "TIFAC-CORE, Amrita Vishwa Vidyapeetham, Coimbatore, invites you to \"L3m0n CTF 2026\", our annual flagship Capture The Flag competition!\r\n\r\n- 12-hour Jeopardy-style online qualifiers.\r\n- Open to teams of 1–4 participants.\r\n- Challenges across Web, Pwn, Cryptography, AI/LLM, Forensics, OSINT and more.\r\n- Beginner-friendly category for newcomers.\r\n- Top teams advance to the on-campus finals at Coimbatore to be held on December 12th, 2026.\r\n\r\nQualifiers Date: November 28th, 2026  \r\nTime: 4:30 AM – 4:30 PM GMT\r\n\r\nRegister and stay tuned for updates: https://l3m0nctf.xyz",
-      "participants": 157,
-      "isCtftime": true
-    },
     {
       "id": "ctftime-3489",
       "ctftimeId": 3489,
@@ -144,7 +128,7 @@
       "weight": 79.51,
       "location": "",
       "description": "Team bi0s invites you to our prestigious bi0sCTF 2026, a premier hacking event designed for hackers of all generations. We are dedicated to crafting challenges that incorporate the latest vulnerabilities, responsibly pushing the boundaries of innovation to ensure a delightful and enriching experience for all participants.\r\n\r\nStay tuned for official updates by following us on https://twitter.com/teambi0s.",
-      "participants": 206,
+      "participants": 215,
       "isCtftime": true
     },
     {
@@ -224,7 +208,7 @@
       "weight": 22.9,
       "location": "",
       "description": "BSides Algiers 2026 CTF, a jeopardy-style CTF featuring intermediate to extreme challenges on reverse-engineering, binary exploitation, cryptography, web security and more.\r\n\r\nOrganized by Shellmates Club.\r\n\r\nInfra sponsored by https://goo.gle/ctfsponsorship\r\n\r\nNote: The CTF will be both onsite and online, but only Algerian teams can play onsite.",
-      "participants": 41,
+      "participants": 42,
       "isCtftime": true
     },
     {
