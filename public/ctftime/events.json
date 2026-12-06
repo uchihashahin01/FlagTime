@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T23:43:18.061Z",
+  "generatedAt": "2026-12-06T05:21:33.419Z",
   "source": "ctftime.org",
   "count": 24,
   "events": [
@@ -112,7 +112,7 @@
       "weight": 59,
       "location": "",
       "description": "niteCTF, hosted by Cryptonite, is designed to help students explore new & diverse areas of cybersecurity while providing a platform for experienced players to sharpen their skills. The CTF features a wide range of challenges spanning multiple domains including Hardware Security, Cryptography, Web Exploitation, Digital Forensics, Binary Exploitation, Reverse Engineering, and more!\r\n\r\nJoin the official discord for updates: https://discord.gg/jw8bdf3Hw4\r\n\r\n~ hosted by <a href=\"https://cryptonitemit.in\" target=\"_blank\">Cryptonite</a>\r\n\r\nIndustry Sponsor: <a href=\"https://hex-rays.com/\">Hex-Rays</a>\r\n\r\nInfra sponsored by <a href=\"https://goo.gle/ctfsponsorship\" target=\"_blank\">goo.gle/ctfsponsorship</a>",
-      "participants": 183,
+      "participants": 184,
       "isCtftime": true
     },
     {
@@ -160,7 +160,7 @@
       "weight": 22.9,
       "location": "",
       "description": "BSides Algiers 2026 CTF, a jeopardy-style CTF featuring intermediate to extreme challenges on reverse-engineering, binary exploitation, cryptography, web security and more.\r\n\r\nOrganized by Shellmates Club.\r\n\r\nInfra sponsored by https://goo.gle/ctfsponsorship\r\n\r\nNote: The CTF will be both onsite and online, but only Algerian teams can play onsite.",
-      "participants": 46,
+      "participants": 47,
       "isCtftime": true
     },
     {
@@ -224,7 +224,7 @@
       "weight": 77.38,
       "location": "",
       "description": "BackdoorCTF is the flagship event of InfoSecIITR.\r\n\r\nCategories will include Pwn, Rev, Web, Crypto, Forensics, Misc\r\n\r\nDiscord invite for the competition is https://discord.gg/chHtsSTQ2\r\n\r\nSupported by our Sponsors:\r\n\r\nInfra sponsored by <a href=\"https://goo.gle/ctfsponsorship\">goo.gle/ctfsponsorship</a>\r\n\r\nOther Sponsors for BackdoorCTF 2026 will be announced soon.\r\n\r\nHappy Hacking!",
-      "participants": 85,
+      "participants": 86,
       "isCtftime": true
     },
     {
