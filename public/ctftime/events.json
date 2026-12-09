@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:04:47.368Z",
+  "generatedAt": "2026-12-09T09:02:45.851Z",
   "source": "ctftime.org",
   "count": 29,
   "events": [
@@ -96,7 +96,7 @@
       "weight": 59,
       "location": "",
       "description": "niteCTF, hosted by Cryptonite, is designed to help students explore new & diverse areas of cybersecurity while providing a platform for experienced players to sharpen their skills. The CTF features a wide range of challenges spanning multiple domains including Hardware Security, Cryptography, Web Exploitation, Digital Forensics, Binary Exploitation, Reverse Engineering, and more!\r\n\r\nJoin the official discord for updates: https://discord.gg/jw8bdf3Hw4\r\n\r\n~ hosted by <a href=\"https://cryptonitemit.in\" target=\"_blank\">Cryptonite</a>\r\n\r\nPrize Sponsor: <a href=\"http://dfsec.com\" target=\"_blank\">Dafaflow Security</a> • <a href=\"https://osec.io/\" target=\"_blank\">OtterSec</a>\r\n\r\nIndustry Sponsor: <a href=\"https://hex-rays.com/\">Hex-Rays</a> • <a href=\"https://cyberwave.network/\" target=\"_blank\">Cyberwave</a>\r\n\r\nInfra sponsored by <a href=\"https://goo.gle/ctfsponsorship\" target=\"_blank\">goo.gle/ctfsponsorship</a>",
-      "participants": 271,
+      "participants": 278,
       "isCtftime": true
     },
     {
@@ -240,7 +240,7 @@
       "weight": 77.38,
       "location": "",
       "description": "BackdoorCTF is the flagship event of InfoSecIITR.\r\n\r\nCategories will include Pwn, Rev, Web, Crypto, Forensics, Misc\r\n\r\nDiscord invite for the competition is https://discord.gg/chHtsSTQ2\r\n\r\nSupported by our Sponsors:\r\n\r\n<b>Diamond Sponsor:\r\n- Exabite</b> (https://exabite.ai/)\r\n\r\nPlatinum Sponsors:\r\n- Hex-Rays (https://hex-rays.com/)\r\n- Dataflow Security (https://dfsec.com/)\r\n- Netlas (https://netlas.io/)\r\n- TryHackMe (https://tryhackme.com/)\r\n- Knight Squad Academy (<a href=\"https://knightsquad.academy/\">https://knightsquad.academy/</a>)\r\n\r\nGold Sponsors:\r\n- White Knight Labs (https://whiteknightlabs.com/)\r\n- Binary Ninja (<a href=\"https://binary.ninja/\">https://binary.ninja/</a>)\r\n- Campfire Security (https://campfiresecurity.dk/)\r\n\r\nSilver Sponsor:\r\n- Altered Security (https://www.alteredsecurity.com/)\r\n\r\nInfrastructure Sponsored by:\r\n- Google Cloud (<a href=\"https://goo.gle/ctfsponsorship\">goo.gle/ctfsponsorship</a>)\r\n\r\nHappy Hacking!",
-      "participants": 105,
+      "participants": 106,
       "isCtftime": true
     },
     {
@@ -256,7 +256,7 @@
       "weight": 0,
       "location": "",
       "description": "After coming together with an amazing run in 2026, the team at idktheflag is excited to announce our first, end of year CTF!\r\n\r\nCategories will include Crypto, Pwn, Rev, Forensics, OSINT and NOT Web (maybe)! \r\n\r\nWe've taken a lot of care to ensure each challenge we put out is original and not slopped with AI. Likewise, we will take a stance against fully autonomous teams in the interest of promoting human ingenuity and creativity.\r\n\r\nNo team size limit. ",
-      "participants": 27,
+      "participants": 29,
       "isCtftime": true
     },
     {
@@ -304,7 +304,7 @@
       "weight": 0,
       "location": "",
       "description": "THE FINAL EXPLOIT CTF 2026\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n$5,000,000+ IN VOUCHERS & REWARDS\r\n\r\nAiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n• $5 MILLION+ in exclusive rewards.\r\n• 100+ global sponsors and industry leaders.\r\n• 48 hours of real-world cybersecurity challenges.\r\n• 70 teams advancing to the Grand Final in Jordan.\r\n• Exclusive rewards beyond the winning teams.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n100% FREE • ONLINE • WORLDWIDE\r\n\r\nDecember 29–31, 2026\r\n\r\nREGISTER NOW: https://voidteamjo.com/\r\n\r\nDiscord: https://discord.gg/teamvoid\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nDon't just compete. Make history.",
-      "participants": 35,
+      "participants": 36,
       "isCtftime": true
     },
     {
