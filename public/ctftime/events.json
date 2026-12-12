@@ -1,24 +1,8 @@
 {
-  "generatedAt": "2026-12-12T02:04:26.030Z",
+  "generatedAt": "2026-12-12T17:38:19.147Z",
   "source": "ctftime.org",
-  "count": 26,
+  "count": 25,
   "events": [
-    {
-      "id": "ctftime-3480",
-      "ctftimeId": 3480,
-      "title": "bi0sCTF 2026",
-      "start": "2026-12-05T05:00:00+00:00",
-      "finish": "2026-12-06T17:00:00+00:00",
-      "url": "https://ctf.bi0s.in/",
-      "ctftimeUrl": "https://ctftime.org/event/3480/",
-      "logo": "https://ctftime.org//media/events/dark-logo_1.png",
-      "format": "Jeopardy",
-      "weight": 79.51,
-      "location": "",
-      "description": "Team bi0s invites you to our prestigious bi0sCTF 2026, a premier hacking event designed for hackers of all generations. We are dedicated to crafting challenges that incorporate the latest vulnerabilities, responsibly pushing the boundaries of innovation to ensure a delightful and enriching experience for all participants.\r\n\r\nStay tuned for official updates by following us on https://twitter.com/teambi0s.",
-      "participants": 215,
-      "isCtftime": true
-    },
     {
       "id": "ctftime-3519",
       "ctftimeId": 3519,
@@ -80,7 +64,7 @@
       "weight": 0,
       "location": "Amrita Vishwa Vidhyapeetham, Ettimadai Campus, Coimbatore",
       "description": "TIFAC-CORE, Amrita Vishwa Vidyapeetham, Coimbatore, invites you to \"L3m0n CTF 2026\", our annual flagship Capture The Flag competition!\r\n\r\n- Challenges across Web, Pwn, Cryptography, AI/LLM, Forensics, OSINT and more.\r\n\r\n- Top teams have been invited to the on-campus finals at Coimbatore to be held from December 12th to 13th, 2026. \r\n(4:30 AM – 4:30 AM GMT)",
-      "participants": 9,
+      "participants": 10,
       "isCtftime": true
     },
     {
@@ -128,7 +112,7 @@
       "weight": 22.9,
       "location": "",
       "description": "BSides Algiers 2026 CTF, a jeopardy-style CTF featuring intermediate to extreme challenges on reverse-engineering, binary exploitation, cryptography, web security and more.\r\n\r\nOrganized by Shellmates Club.\r\n\r\nInfra sponsored by https://goo.gle/ctfsponsorship\r\n\r\nNote: The CTF will be both onsite and online, but only Algerian teams can play onsite.",
-      "participants": 76,
+      "participants": 89,
       "isCtftime": true
     },
     {
@@ -192,7 +176,7 @@
       "weight": 77.38,
       "location": "",
       "description": "BackdoorCTF is the flagship event of InfoSecIITR.\r\n\r\nCategories will include Pwn, Rev, Web, Crypto, Forensics, Misc\r\n\r\nDiscord invite for the competition is https://discord.gg/chHtsSTQ2\r\n\r\nSupported by our Sponsors:\r\n\r\n<b>Diamond Sponsor:\r\n- Exabite</b> (https://exabite.ai/)\r\n\r\nPlatinum Sponsors:\r\n- Hex-Rays (https://hex-rays.com/)\r\n- Dataflow Security (https://dfsec.com/)\r\n- Netlas (https://netlas.io/)\r\n- TryHackMe (https://tryhackme.com/)\r\n- Knight Squad Academy (<a href=\"https://knightsquad.academy/\">https://knightsquad.academy/</a>)\r\n\r\nGold Sponsors:\r\n- White Knight Labs (https://whiteknightlabs.com/)\r\n- Binary Ninja (<a href=\"https://binary.ninja/\">https://binary.ninja/</a>)\r\n- Campfire Security (https://campfiresecurity.dk/)\r\n\r\nSilver Sponsor:\r\n- Altered Security (https://www.alteredsecurity.com/)\r\n\r\nInfrastructure Sponsored by:\r\n- Google Cloud (<a href=\"https://goo.gle/ctfsponsorship\">goo.gle/ctfsponsorship</a>)\r\n\r\nHappy Hacking!",
-      "participants": 111,
+      "participants": 115,
       "isCtftime": true
     },
     {
@@ -208,7 +192,7 @@
       "weight": 0,
       "location": "",
       "description": "After coming together with an amazing run in 2026, the team at idktheflag is excited to announce our first, end of year CTF!\r\n\r\nCategories will include Crypto, Pwn, Rev, Forensics, OSINT and NOT Web (maybe)! \r\n\r\nWe've taken a lot of care to ensure each challenge we put out is original and not slopped with AI. Likewise, we will take a stance against fully autonomous teams in the interest of promoting human ingenuity and creativity.\r\n\r\nNo team size limit. ",
-      "participants": 35,
+      "participants": 38,
       "isCtftime": true
     },
     {
@@ -240,7 +224,7 @@
       "weight": 0,
       "location": "",
       "description": "TODO\r\n\r\n---\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
-      "participants": 13,
+      "participants": 15,
       "isCtftime": true
     },
     {
@@ -336,7 +320,7 @@
       "weight": 28.32,
       "location": "",
       "description": "BITSCTF {2027} is our annual CTF competition organized by BITSkrieg from BITS Goa, India. This flagship event of our annual tech festival, Quark, caters to all skill levels. \r\n\r\nThe event will be fully online without needing to participate offline in any way or form. Challenge authors and core members of BITSkrieg would be forbidden to participate.\r\n\r\nDetails:\r\n- Date: February 5-7, 2027\r\n- Time: 12:00 IST (Feb 5) to 12:00 IST (Feb 7)\r\n- Duration: 48 hours\r\n\r\nCategories include all the generic CTF categories, with possibilities of out-of-the-box new challenges (depends on the time we get to make stuff).\r\n\r\nKey Rules:\r\n1. No Maximum team size\r\n2. Dynamic scoring system\r\n3. Official communication via Discord \r\n4. Valid contact information required for prizes \r\n5. Inappropriate behavior leads to disqualification\r\n6. Administrators' decisions are final\r\n7. Any other information will be shared on Discord.\r\n\r\nFull rules, registration, and Discord link will be available on the official BITSCTF website.\r\n\r\nJoin us to showcase your skills and compete with cybersecurity enthusiasts worldwide!",
-      "participants": 1,
+      "participants": 2,
       "isCtftime": true
     },
     {
@@ -352,7 +336,7 @@
       "weight": 75.96,
       "location": "",
       "description": "LA CTF is an annual Capture the Flag (CTF) competition hosted by ACM Cyber at UCLA and its CTF team, Psi Beta Rho. LA CTF has challenges for all skill levels, whether you're tackling your first exploit or have professional cybersecurity experience.\r\n\r\nThe event will feature a jeopardy-style CTF competition, talks from cybersecurity professionals, and (for in-person attendees) food, merch, and fun side events. If you are interested in attending, join the Discord to stay up to date with the latest information!\r\n\r\nDiscord: https://lac.tf/discord\r\n\r\nChallenge archive can be found here: https://github.com/uclaacm/lactf-archive",
-      "participants": 2,
+      "participants": 3,
       "isCtftime": true
     },
     {
@@ -368,7 +352,7 @@
       "weight": 25,
       "location": "",
       "description": "Null Origin: Beyond the Earth 2027 is CyberHx's International Cybersecurity Space Challenge: a free, online, 12-hour Jeopardy CTF built around space systems.\r\n\r\nChallenges: a space systems track (satellite communication, ground stations, navigation and telemetry) alongside web, cryptography, digital forensics, OSINT and pwn.\r\n\r\n- Free to play\r\n- Online, open to everyone from any country: students, professionals and security enthusiasts\r\n- Teams of 1 to 4 players\r\n- Start: Saturday 27 February 2027, 04:30 UTC (10:00 AM IST)\r\n- Duration: 12 hours\r\n\r\nRegister your team: https://cyberhx.com/beyond-the-earth?registrationform\r\n\r\nEvery registered team gets a verified mission boarding pass and its own referral link. The CTF platform link and the start announcement are sent to registered team captains by email.",
-      "participants": 4,
+      "participants": 7,
       "isCtftime": true
     },
     {
