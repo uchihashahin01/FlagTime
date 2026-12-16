@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T08:18:51.676Z",
+  "generatedAt": "2026-12-16T19:15:00.734Z",
   "source": "ctftime.org",
-  "count": 28,
+  "count": 30,
   "events": [
     {
       "id": "ctftime-3367",
@@ -96,7 +96,7 @@
       "weight": 22.9,
       "location": "",
       "description": "BSides Algiers 2026 CTF, a jeopardy-style CTF featuring intermediate to extreme challenges on reverse-engineering, binary exploitation, cryptography, web security and more.\r\n\r\nOrganized by Shellmates Club.\r\n\r\nInfra sponsored by https://goo.gle/ctfsponsorship\r\n\r\nNote: The CTF will be both onsite and online, but only Algerian teams can play onsite.",
-      "participants": 180,
+      "participants": 189,
       "isCtftime": true
     },
     {
@@ -112,7 +112,7 @@
       "weight": 0,
       "location": "UAE, Dubai",
       "description": "Root the Night is a two-hour, on-site team CTF hosted by the OffSec UAE Chapter as part of our community night in Dubai. It is open to all skill levels, whether you're working toward your first OffSec certification or already have a few.\r\n\r\nFormat\r\nTeams of up to 3 members get five boot2root machines ranging from Easy to Hard, all going live at 6:00 PM GST. Each machine has a user flag (initial access) and a root flag (full compromise), scored separately, so every bit of progress counts toward the leaderboard.\r\n\r\nAreas covered\r\n- Enumeration and reconnaissance\r\n- Web application exploitation\r\n- Linux and Windows privilege escalation\r\n- Active Directory\r\n\r\nRules\r\nThe use of AI tools (ChatGPT, Claude, Copilot or any other LLM) is strictly banned. Teams found using AI will be disqualified.\r\n\r\nEvent details\r\nDate: 18 December 2026\r\nDoors open: 5:45 PM GST, CTF runs 6:00 PM to 8:00 PM GST, event ends 8:30 PM GST\r\nVenue: in5 Tech, King Salman Bin Abdulaziz Al Saud St, near the Tram Station and Al Sufouh, Dubai, UAE",
-      "participants": 18,
+      "participants": 20,
       "isCtftime": true
     },
     {
@@ -160,23 +160,23 @@
       "weight": 77.38,
       "location": "",
       "description": "BackdoorCTF is the flagship event of InfoSecIITR.\r\n\r\nCategories will include Pwn, Rev, Web, Crypto, Forensics, Misc\r\n\r\nDiscord invite for the competition is https://discord.gg/TFJRFCuE83\r\n\r\nSupported by our Sponsors:\r\n\r\n<b>Diamond Sponsor:\r\n- Exabite</b> (https://exabite.ai/)\r\n\r\nPlatinum Sponsors:\r\n- Hex-Rays (https://hex-rays.com/)\r\n- Dataflow Security (https://dfsec.com/)\r\n- Netlas (https://netlas.io/)\r\n- TryHackMe (https://tryhackme.com/)\r\n- Knight Squad Academy (<a href=\"https://knightsquad.academy/\">https://knightsquad.academy/</a>)\r\n\r\nGold Sponsors:\r\n- White Knight Labs (https://whiteknightlabs.com/)\r\n- Binary Ninja (<a href=\"https://binary.ninja/\">https://binary.ninja/</a>)\r\n- Campfire Security (https://campfiresecurity.dk/)\r\n\r\nSilver Sponsor:\r\n- Altered Security (https://www.alteredsecurity.com/)\r\n\r\nInfrastructure Sponsored by:\r\n- Google Cloud (<a href=\"https://goo.gle/ctfsponsorship\">goo.gle/ctfsponsorship</a>)\r\n\r\nHappy Hacking!",
-      "participants": 177,
+      "participants": 187,
       "isCtftime": true
     },
     {
-      "id": "ctftime-3537",
-      "ctftimeId": 3537,
-      "title": "Synchrony Infosec University Hackathon 2026",
-      "start": "2026-12-20T00:00:00+00:00",
-      "finish": "2027-01-03T00:00:00+00:00",
-      "url": "https://syfinfosechackathon.org/",
-      "ctftimeUrl": "https://ctftime.org/event/3537/",
-      "logo": null,
+      "id": "ctftime-3543",
+      "ctftimeId": 3543,
+      "title": "Sherlock'd CTF 2026 Qualifiers",
+      "start": "2026-12-20T04:30:00+00:00",
+      "finish": "2026-12-20T16:30:00+00:00",
+      "url": "https://sherlockdgdg.vercel.app/",
+      "ctftimeUrl": "https://ctftime.org/event/3543/",
+      "logo": "https://ctftime.org//media/events/gdg-logo_21_1.png",
       "format": "Jeopardy",
       "weight": 0,
-      "location": "https://syfinfosechackathon.org",
-      "description": "We are excited to announce the return of the Infosec University Hackathon 2026, hosted by Synchrony. At Synchrony, we are dedicated to empowering the next generation of cybersecurity professionals and this hackathon is your gateway to step into that future & compete with the best, and win 5+ Lakhs. You could also get an opportunity to intern with Synchrony, with a chance to transition into a full-time role.\r\n \r\n\r\n⏳ Last Date to Register: 18 December 2026\r\nQualifier Round: 20 December 2026\r\nGrand Finale: 03 January 2027",
-      "participants": 0,
+      "location": "",
+      "description": "Google Developer Groups On Campus RVCE presents Sherlock'd, a mystery themed Capture The Flag (CTF) challenge where every flag is a piece of evidence and every challenge is a lead waiting to be followed.\r\nTeam size: 1-3 members\r\n\r\nSherlock'd will be conducted in two rounds:\r\n\r\nRound 1: Online Qualifier:\r\nDate: 20 December 2026\r\nTimings: 10 AM - 10 PM IST \r\n(UTC: 4:30 AM - 4:30 PM)\r\n\r\nParticipants will compete online through a series of cybersecurity challenges. At the end of Round 1, the top 50 teams will qualify for the final round.\r\n\r\nRound 2: Offline Finale:\r\nDate: 30 January 2027\r\nVenue: RV College of Engineering, Bengaluru\r\n\r\nGather your team, sharpen your skills, and get ready to crack the case. \"The game is afoot!\" ️",
+      "participants": 4,
       "isCtftime": true
     },
     {
@@ -192,7 +192,7 @@
       "weight": 0,
       "location": "",
       "description": "After coming together with an amazing run in 2026, the team at idktheflag is excited to announce our first, end of year CTF!\r\n\r\nCategories will include Crypto, Pwn, Rev, Forensics, OSINT and NOT Web (maybe)! \r\n\r\nWe've taken a lot of care to ensure each challenge we put out is original and not slopped with AI. Likewise, we will take a stance against fully autonomous teams in the interest of promoting human ingenuity and creativity.\r\n\r\nNo team size limit. ",
-      "participants": 58,
+      "participants": 60,
       "isCtftime": true
     },
     {
@@ -224,7 +224,7 @@
       "weight": 0,
       "location": "",
       "description": "TODO\r\n\r\n---\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
-      "participants": 22,
+      "participants": 23,
       "isCtftime": true
     },
     {
@@ -240,7 +240,7 @@
       "weight": 0,
       "location": "",
       "description": "THE FINAL EXPLOIT CTF 2026\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n$5,000,000+ IN VOUCHERS & REWARDS\r\n\r\nAiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n• $5 MILLION+ in exclusive rewards.\r\n• 100+ global sponsors and industry leaders.\r\n• 48 hours of real-world cybersecurity challenges.\r\n• 70 teams advancing to the Grand Final in Jordan.\r\n• Exclusive rewards beyond the winning teams.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n100% FREE • ONLINE • WORLDWIDE\r\n\r\nDecember 29–31, 2026\r\n\r\nREGISTER NOW: https://voidteamjo.com/\r\n\r\nDiscord: https://discord.gg/teamvoid\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nDon't just compete. Make history.",
-      "participants": 53,
+      "participants": 55,
       "isCtftime": true
     },
     {
@@ -308,6 +308,22 @@
       "isCtftime": true
     },
     {
+      "id": "ctftime-3544",
+      "ctftimeId": 3544,
+      "title": "Entropy CTF",
+      "start": "2027-01-16T12:00:00+00:00",
+      "finish": "2027-01-17T12:00:00+00:00",
+      "url": "https://ctf.rarebytehub.com/events/entropy",
+      "ctftimeUrl": "https://ctftime.org/event/3544/",
+      "logo": "https://ctftime.org//media/events/rare-byte-hub_2.png",
+      "format": "Jeopardy",
+      "weight": 0,
+      "location": "",
+      "description": "Entropy CTF is a Jeopardy-style, team-based Capture The Flag competition organized by Rare Byte Hub. It features challenges in web exploitation, cryptography, reverse engineering, forensics, miscellaneous and more, with difficulty levels ranging from beginner-friendly to advanced, so players of every skill level can take part.",
+      "participants": 0,
+      "isCtftime": true
+    },
+    {
       "id": "ctftime-3527",
       "ctftimeId": 3527,
       "title": "2027 Embedded Capture the Flag",
@@ -321,6 +337,22 @@
       "location": "",
       "description": "The Embedded Capture the Flag (eCTF) is an embedded security competition run by MITRE that puts participants through the experience of trying to create a secure system and then learning from their mistakes. The main target is a real physical embedded device, which opens the scope of the challenge to include physical/proximal access attacks. The eCTF is a two-phase competition with attack and defense components. In the first phase, competitors design and implement a secure system based on a set of challenge requirements. The second phase involves analyzing and attacking the other teams’ designs.\r\n\r\nIn the 2027 eCTF, teams will design and implement a secure bootloader for an unmanned aerial vehicle (UAV). The system must allow users to securely update and boot custom applications without compromising system integrity or leaking sensitive intellectual property.\r\n\r\nThe eCTF is only open to active students.",
       "participants": 1,
+      "isCtftime": true
+    },
+    {
+      "id": "ctftime-3545",
+      "ctftimeId": 3545,
+      "title": "QUESTCON CTF 2027",
+      "start": "2027-01-23T04:30:00+00:00",
+      "finish": "2027-01-24T04:30:00+00:00",
+      "url": "https://questcon.ctf7.com/",
+      "ctftimeUrl": "https://ctftime.org/event/3545/",
+      "logo": "https://ctftime.org//media/events/Neon_Cyberpunk_QuestCon_Logo.png",
+      "format": "Jeopardy",
+      "weight": 0,
+      "location": "",
+      "description": "ENTER THE QUEST. MASTER THE DIGITAL FRONTIER.\r\n\r\nQUESTCON CTF 2027 is a 24-hour international online Jeopardy-style Capture The Flag competition organized by the OWASP Student Chapter, PCCoE, Pune, India.\r\n\r\nThe competition is open to cybersecurity enthusiasts worldwide, from beginners to experienced players.\r\n\r\nEVENT DETAILS\r\n\r\n- Start: 23 January 2027, 10:00 AM IST (04:30 UTC)\r\n- End: 24 January 2027, 10:00 AM IST (04:30 UTC)\r\n- Duration: 24 hours\r\n- Format: Jeopardy\r\n- Mode: Online\r\n- Team Size: 1–5 members\r\n- Registration Deadline: 22 January 2027\r\n\r\nCHALLENGE CATEGORIES\r\n\r\n- Web Security\r\n- Cryptography\r\n- Digital Forensics\r\n- Reverse Engineering\r\n- Binary Exploitation\r\n- OSINT\r\n- Steganography\r\n- AI Security\r\n- Miscellaneous\r\n\r\nPRIZE POOL\r\n\r\nTotal Cash Prize Pool: ₹15,000 INR\r\n\r\n- First Place: ₹7,000\r\n- Second Place: ₹5,000\r\n- Third Place: ₹3,000\r\n\r\nSPONSORS & PARTNERS\r\n\r\n- State Street\r\n- IITB Trust Lab\r\n\r\nREGISTRATION & COMMUNITY\r\n\r\nOfficial Website: https://questcon.ctf7.com/\r\n\r\nRegistration: https://questcon.ctf7.com/console/\r\n\r\nDiscord: https://discord.gg/9BpjC2TxeK\r\n\r\nWhatsApp Community: https://chat.whatsapp.com/E8QvjRPKpu901NczkOG0nh\r\n\r\nLinkedIn: https://in.linkedin.com/company/owasp-student-chapter-pccoe\r\n\r\nCONTACT\r\n\r\nEmail: owasp@pccoepune.org\r\n\r\nThink Beyond Limits. Hack the Challenge. Capture the Flag.",
+      "participants": 0,
       "isCtftime": true
     },
     {
@@ -400,7 +432,7 @@
       "weight": 25,
       "location": "",
       "description": "Null Origin: Beyond the Earth 2027 is CyberHx's International Cybersecurity Space Challenge: a free, online, 12-hour Jeopardy CTF built around space systems.\r\n\r\nChallenges: a space systems track (satellite communication, ground stations, navigation and telemetry) alongside web, cryptography, digital forensics, OSINT and pwn.\r\n\r\n- Free to play\r\n- Online, open to everyone from any country: students, professionals and security enthusiasts\r\n- Teams of 1 to 4 players\r\n- Start: Saturday 27 February 2027, 04:30 UTC (10:00 AM IST)\r\n- Duration: 12 hours\r\n\r\nRegister your team: https://cyberhx.com/beyond-the-earth?registrationform\r\n\r\nEvery registered team gets a verified mission boarding pass and its own referral link. The CTF platform link and the start announcement are sent to registered team captains by email.",
-      "participants": 15,
+      "participants": 17,
       "isCtftime": true
     },
     {
