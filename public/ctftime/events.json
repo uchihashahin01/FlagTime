@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:15:00.734Z",
+  "generatedAt": "2026-12-17T01:40:55.683Z",
   "source": "ctftime.org",
   "count": 30,
   "events": [
@@ -89,14 +89,14 @@
       "title": "BSides Algiers 2026",
       "start": "2026-12-17T19:00:00+00:00",
       "finish": "2026-12-19T07:00:00+00:00",
-      "url": "https://bsides-algiers-2k26.shellmates.club/",
+      "url": "https://bsides.shellmates.club/",
       "ctftimeUrl": "https://ctftime.org/event/3475/",
       "logo": "https://ctftime.org//media/events/image_1.jpg",
       "format": "Jeopardy",
       "weight": 22.9,
       "location": "",
-      "description": "BSides Algiers 2026 CTF, a jeopardy-style CTF featuring intermediate to extreme challenges on reverse-engineering, binary exploitation, cryptography, web security and more.\r\n\r\nOrganized by Shellmates Club.\r\n\r\nInfra sponsored by https://goo.gle/ctfsponsorship\r\n\r\nNote: The CTF will be both onsite and online, but only Algerian teams can play onsite.",
-      "participants": 189,
+      "description": "BSides Algiers 2026 CTF, a jeopardy-style CTF featuring intermediate to extreme challenges on reverse-engineering, binary exploitation, cryptography, web security and more.\r\n\r\nOrganized by Shellmates Club.\r\n\r\nInfra sponsored by https://goo.gle/ctfsponsorship\r\n\r\nNote: The CTF will be both onsite and online, but only Algerian teams can play onsite.\r\n\r\nJoin the discord server: https://discord.gg/beHeXGtsB\r\n",
+      "participants": 193,
       "isCtftime": true
     },
     {
@@ -160,7 +160,7 @@
       "weight": 77.38,
       "location": "",
       "description": "BackdoorCTF is the flagship event of InfoSecIITR.\r\n\r\nCategories will include Pwn, Rev, Web, Crypto, Forensics, Misc\r\n\r\nDiscord invite for the competition is https://discord.gg/TFJRFCuE83\r\n\r\nSupported by our Sponsors:\r\n\r\n<b>Diamond Sponsor:\r\n- Exabite</b> (https://exabite.ai/)\r\n\r\nPlatinum Sponsors:\r\n- Hex-Rays (https://hex-rays.com/)\r\n- Dataflow Security (https://dfsec.com/)\r\n- Netlas (https://netlas.io/)\r\n- TryHackMe (https://tryhackme.com/)\r\n- Knight Squad Academy (<a href=\"https://knightsquad.academy/\">https://knightsquad.academy/</a>)\r\n\r\nGold Sponsors:\r\n- White Knight Labs (https://whiteknightlabs.com/)\r\n- Binary Ninja (<a href=\"https://binary.ninja/\">https://binary.ninja/</a>)\r\n- Campfire Security (https://campfiresecurity.dk/)\r\n\r\nSilver Sponsor:\r\n- Altered Security (https://www.alteredsecurity.com/)\r\n\r\nInfrastructure Sponsored by:\r\n- Google Cloud (<a href=\"https://goo.gle/ctfsponsorship\">goo.gle/ctfsponsorship</a>)\r\n\r\nHappy Hacking!",
-      "participants": 187,
+      "participants": 189,
       "isCtftime": true
     },
     {
@@ -176,7 +176,7 @@
       "weight": 0,
       "location": "",
       "description": "Google Developer Groups On Campus RVCE presents Sherlock'd, a mystery themed Capture The Flag (CTF) challenge where every flag is a piece of evidence and every challenge is a lead waiting to be followed.\r\nTeam size: 1-3 members\r\n\r\nSherlock'd will be conducted in two rounds:\r\n\r\nRound 1: Online Qualifier:\r\nDate: 20 December 2026\r\nTimings: 10 AM - 10 PM IST \r\n(UTC: 4:30 AM - 4:30 PM)\r\n\r\nParticipants will compete online through a series of cybersecurity challenges. At the end of Round 1, the top 50 teams will qualify for the final round.\r\n\r\nRound 2: Offline Finale:\r\nDate: 30 January 2027\r\nVenue: RV College of Engineering, Bengaluru\r\n\r\nGather your team, sharpen your skills, and get ready to crack the case. \"The game is afoot!\" ️",
-      "participants": 4,
+      "participants": 5,
       "isCtftime": true
     },
     {
@@ -192,7 +192,7 @@
       "weight": 0,
       "location": "",
       "description": "After coming together with an amazing run in 2026, the team at idktheflag is excited to announce our first, end of year CTF!\r\n\r\nCategories will include Crypto, Pwn, Rev, Forensics, OSINT and NOT Web (maybe)! \r\n\r\nWe've taken a lot of care to ensure each challenge we put out is original and not slopped with AI. Likewise, we will take a stance against fully autonomous teams in the interest of promoting human ingenuity and creativity.\r\n\r\nNo team size limit. ",
-      "participants": 60,
+      "participants": 61,
       "isCtftime": true
     },
     {
