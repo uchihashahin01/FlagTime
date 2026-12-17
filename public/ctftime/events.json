@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:40:55.683Z",
+  "generatedAt": "2026-12-17T09:08:55.769Z",
   "source": "ctftime.org",
   "count": 30,
   "events": [
@@ -96,7 +96,7 @@
       "weight": 22.9,
       "location": "",
       "description": "BSides Algiers 2026 CTF, a jeopardy-style CTF featuring intermediate to extreme challenges on reverse-engineering, binary exploitation, cryptography, web security and more.\r\n\r\nOrganized by Shellmates Club.\r\n\r\nInfra sponsored by https://goo.gle/ctfsponsorship\r\n\r\nNote: The CTF will be both onsite and online, but only Algerian teams can play onsite.\r\n\r\nJoin the discord server: https://discord.gg/beHeXGtsB\r\n",
-      "participants": 193,
+      "participants": 205,
       "isCtftime": true
     },
     {
@@ -160,7 +160,7 @@
       "weight": 77.38,
       "location": "",
       "description": "BackdoorCTF is the flagship event of InfoSecIITR.\r\n\r\nCategories will include Pwn, Rev, Web, Crypto, Forensics, Misc\r\n\r\nDiscord invite for the competition is https://discord.gg/TFJRFCuE83\r\n\r\nSupported by our Sponsors:\r\n\r\n<b>Diamond Sponsor:\r\n- Exabite</b> (https://exabite.ai/)\r\n\r\nPlatinum Sponsors:\r\n- Hex-Rays (https://hex-rays.com/)\r\n- Dataflow Security (https://dfsec.com/)\r\n- Netlas (https://netlas.io/)\r\n- TryHackMe (https://tryhackme.com/)\r\n- Knight Squad Academy (<a href=\"https://knightsquad.academy/\">https://knightsquad.academy/</a>)\r\n\r\nGold Sponsors:\r\n- White Knight Labs (https://whiteknightlabs.com/)\r\n- Binary Ninja (<a href=\"https://binary.ninja/\">https://binary.ninja/</a>)\r\n- Campfire Security (https://campfiresecurity.dk/)\r\n\r\nSilver Sponsor:\r\n- Altered Security (https://www.alteredsecurity.com/)\r\n\r\nInfrastructure Sponsored by:\r\n- Google Cloud (<a href=\"https://goo.gle/ctfsponsorship\">goo.gle/ctfsponsorship</a>)\r\n\r\nHappy Hacking!",
-      "participants": 189,
+      "participants": 193,
       "isCtftime": true
     },
     {
@@ -176,7 +176,7 @@
       "weight": 0,
       "location": "",
       "description": "Google Developer Groups On Campus RVCE presents Sherlock'd, a mystery themed Capture The Flag (CTF) challenge where every flag is a piece of evidence and every challenge is a lead waiting to be followed.\r\nTeam size: 1-3 members\r\n\r\nSherlock'd will be conducted in two rounds:\r\n\r\nRound 1: Online Qualifier:\r\nDate: 20 December 2026\r\nTimings: 10 AM - 10 PM IST \r\n(UTC: 4:30 AM - 4:30 PM)\r\n\r\nParticipants will compete online through a series of cybersecurity challenges. At the end of Round 1, the top 50 teams will qualify for the final round.\r\n\r\nRound 2: Offline Finale:\r\nDate: 30 January 2027\r\nVenue: RV College of Engineering, Bengaluru\r\n\r\nGather your team, sharpen your skills, and get ready to crack the case. \"The game is afoot!\" ️",
-      "participants": 5,
+      "participants": 7,
       "isCtftime": true
     },
     {
@@ -192,7 +192,7 @@
       "weight": 0,
       "location": "",
       "description": "After coming together with an amazing run in 2026, the team at idktheflag is excited to announce our first, end of year CTF!\r\n\r\nCategories will include Crypto, Pwn, Rev, Forensics, OSINT and NOT Web (maybe)! \r\n\r\nWe've taken a lot of care to ensure each challenge we put out is original and not slopped with AI. Likewise, we will take a stance against fully autonomous teams in the interest of promoting human ingenuity and creativity.\r\n\r\nNo team size limit. ",
-      "participants": 61,
+      "participants": 63,
       "isCtftime": true
     },
     {
@@ -240,7 +240,7 @@
       "weight": 0,
       "location": "",
       "description": "THE FINAL EXPLOIT CTF 2026\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n$5,000,000+ IN VOUCHERS & REWARDS\r\n\r\nAiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n• $5 MILLION+ in exclusive rewards.\r\n• 100+ global sponsors and industry leaders.\r\n• 48 hours of real-world cybersecurity challenges.\r\n• 70 teams advancing to the Grand Final in Jordan.\r\n• Exclusive rewards beyond the winning teams.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n100% FREE • ONLINE • WORLDWIDE\r\n\r\nDecember 29–31, 2026\r\n\r\nREGISTER NOW: https://voidteamjo.com/\r\n\r\nDiscord: https://discord.gg/teamvoid\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nDon't just compete. Make history.",
-      "participants": 55,
+      "participants": 56,
       "isCtftime": true
     },
     {
@@ -288,7 +288,7 @@
       "weight": 50,
       "location": "",
       "description": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc.\r\n\r\nJoin the event discord server: https://discord.gg/4mQP8Tk3JE\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
-      "participants": 5,
+      "participants": 6,
       "isCtftime": true
     },
     {
@@ -400,7 +400,7 @@
       "weight": 28.32,
       "location": "",
       "description": "BITSCTF {2027} is our annual CTF competition organized by BITSkrieg from BITS Goa, India. This flagship event of our annual tech festival, Quark, caters to all skill levels. \r\n\r\nThe event will be fully online without needing to participate offline in any way or form. Challenge authors and core members of BITSkrieg would be forbidden to participate.\r\n\r\nDetails:\r\n- Date: February 5-7, 2027\r\n- Time: 12:00 IST (Feb 5) to 12:00 IST (Feb 7)\r\n- Duration: 48 hours\r\n\r\nCategories include all the generic CTF categories, with possibilities of out-of-the-box new challenges (depends on the time we get to make stuff).\r\n\r\nKey Rules:\r\n1. No Maximum team size\r\n2. Dynamic scoring system\r\n3. Official communication via Discord \r\n4. Valid contact information required for prizes \r\n5. Inappropriate behavior leads to disqualification\r\n6. Administrators' decisions are final\r\n7. Any other information will be shared on Discord.\r\n\r\nFull rules, registration, and Discord link will be available on the official BITSCTF website.\r\n\r\nJoin us to showcase your skills and compete with cybersecurity enthusiasts worldwide!",
-      "participants": 2,
+      "participants": 3,
       "isCtftime": true
     },
     {
