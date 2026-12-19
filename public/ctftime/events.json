@@ -1,24 +1,8 @@
 {
-  "generatedAt": "2026-12-18T21:30:07.534Z",
+  "generatedAt": "2026-12-19T03:32:00.145Z",
   "source": "ctftime.org",
-  "count": 30,
+  "count": 29,
   "events": [
-    {
-      "id": "ctftime-3498",
-      "ctftimeId": 3498,
-      "title": "Leo's 20th Birthday Bash",
-      "start": "2026-12-12T01:00:00+00:00",
-      "finish": "2026-12-13T01:00:00+00:00",
-      "url": "https://dmoj.ca/contest/leo20",
-      "ctftimeUrl": "https://ctftime.org/event/3498/",
-      "logo": "https://ctftime.org//media/events/this-is-not-a-clue.png",
-      "format": "Hack quest",
-      "weight": 0,
-      "location": "",
-      "description": "Hey! You there! Do you like programming? Do you like puzzles? Do you like... money?\r\n\r\nLeo's 20th Birthday Bash is a 24-hour online team contest that's competitive-programming-ish, CTF-ish, math-olympiad-ish, and puzzle-hunt-ish, all wrapped into one.\r\n\r\nThe contest runs on DMOJ, an online judge for competitive programming, and each team shares one DMOJ account to submit from. Teams can have 1 to 10 members (6 to 8 recommended).\r\n\r\nSome problems are CTF-ish, but DMOJ itself is not part of the contest, so please do not attack, probe, or abuse it. The people at DMOJ are hosting this for free >.<\r\n\r\nThis contest has no sponsors, so all the prize money is from yours truly ;)\r\n\r\nMake sure you've read all the rules (see the contest page). In particular, interactive generative AI is not allowed, because it is stinky.\r\n\r\nSee you there!",
-      "participants": 45,
-      "isCtftime": true
-    },
     {
       "id": "ctftime-3532",
       "ctftimeId": 3532,
@@ -144,7 +128,7 @@
       "weight": 77.38,
       "location": "",
       "description": "BackdoorCTF is the flagship event of InfoSecIITR.\r\n\r\nCategories will include Pwn, Rev, Web, Crypto, Forensics, Misc\r\n\r\nDiscord invite for the competition is https://discord.gg/TFJRFCuE83\r\n\r\nSupported by our Sponsors:\r\n\r\n<b>Diamond Sponsor:\r\n- Exabite</b> (https://exabite.ai/)\r\n\r\nPlatinum Sponsors:\r\n- Hex-Rays (https://hex-rays.com/)\r\n- Dataflow Security (https://dfsec.com/)\r\n- Netlas (https://netlas.io/)\r\n- TryHackMe (https://tryhackme.com/)\r\n- Knight Squad Academy (<a href=\"https://knightsquad.academy/\">https://knightsquad.academy/</a>)\r\n\r\nGold Sponsors:\r\n- White Knight Labs (https://whiteknightlabs.com/)\r\n- Binary Ninja (<a href=\"https://binary.ninja/\">https://binary.ninja/</a>)\r\n- Campfire Security (https://campfiresecurity.dk/)\r\n- OtterSec (https://osec.io/)\r\n\r\nSilver Sponsor:\r\n- Altered Security (https://www.alteredsecurity.com/)\r\n\r\nInfrastructure Sponsored by:\r\n- Google Cloud (<a href=\"https://goo.gle/ctfsponsorship\">goo.gle/ctfsponsorship</a>)\r\n\r\nHappy Hacking!",
-      "participants": 233,
+      "participants": 235,
       "isCtftime": true
     },
     {
@@ -160,7 +144,7 @@
       "weight": 0,
       "location": "",
       "description": "Google Developer Groups On Campus RVCE presents Sherlock'd, a mystery themed Capture The Flag (CTF) challenge where every flag is a piece of evidence and every challenge is a lead waiting to be followed.\r\nTeam size: 1-3 members\r\nDiscord server: https://discord.gg/yUwBZqG75X\r\n\r\nSherlock'd will be conducted in two rounds:\r\n\r\nRound 1: Online Qualifier:\r\nDate: 20 December 2026\r\nTimings: 10 AM - 10 PM IST \r\n(UTC: 4:30 AM - 4:30 PM)\r\n\r\nParticipants will compete online through a series of cybersecurity challenges. At the end of Round 1, the top 50 teams will qualify for the final round.\r\n\r\nRound 2: Offline Finale:\r\nDate: 30 January 2027\r\nVenue: RV College of Engineering, Bengaluru\r\n\r\nGather your team, sharpen your skills, and get ready to crack the case. \"The game is afoot!\" ️\r\n\r\nSponsored by: n8n",
-      "participants": 17,
+      "participants": 18,
       "isCtftime": true
     },
     {
@@ -192,7 +176,7 @@
       "weight": 0,
       "location": "",
       "description": "Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year!\r\n\r\nidktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit.\r\n\r\nOVER $39,800 IN ESTIMATED PRIZE VALUE!\r\n\r\nCompete across a variety of cybersecurity categories, including:\r\n\r\n* Binary Exploitation\r\n* Reverse Engineering\r\n* Web\r\n* Cryptography\r\n* Forensics\r\n* OSINT\r\n* Programming (maybe)",
-      "participants": 69,
+      "participants": 70,
       "isCtftime": true
     },
     {
@@ -224,7 +208,7 @@
       "weight": 0,
       "location": "",
       "description": "TODO\r\n\r\n---\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
-      "participants": 24,
+      "participants": 25,
       "isCtftime": true
     },
     {
@@ -240,7 +224,7 @@
       "weight": 0,
       "location": "",
       "description": "THE FINAL EXPLOIT CTF 2026\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n$5,000,000+ IN VOUCHERS & REWARDS\r\n\r\nAiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n• $5 MILLION+ in exclusive rewards.\r\n• 100+ global sponsors and industry leaders.\r\n• 48 hours of real-world cybersecurity challenges.\r\n• 70 teams advancing to the Grand Final in Jordan.\r\n• Exclusive rewards beyond the winning teams.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n100% FREE • ONLINE • WORLDWIDE\r\n\r\nDecember 29–31, 2026\r\n\r\nREGISTER NOW: https://voidteamjo.com/\r\n\r\nDiscord: https://discord.gg/teamvoid\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nDon't just compete. Make history.",
-      "participants": 59,
+      "participants": 61,
       "isCtftime": true
     },
     {
