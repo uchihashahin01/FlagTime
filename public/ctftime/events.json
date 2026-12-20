@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:29:20.786Z",
+  "generatedAt": "2026-12-20T16:39:43.489Z",
   "source": "ctftime.org",
   "count": 33,
   "events": [
@@ -128,7 +128,7 @@
       "weight": 0,
       "location": "",
       "description": "Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year!\r\n\r\nidktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit.\r\n\r\nOVER $39,800 IN ESTIMATED PRIZE VALUE!\r\n\r\nCompete across a variety of cybersecurity categories, including:\r\n\r\n* Binary Exploitation\r\n* Reverse Engineering\r\n* Web\r\n* Cryptography\r\n* Forensics\r\n* OSINT\r\n* Programming (maybe)",
-      "participants": 80,
+      "participants": 87,
       "isCtftime": true
     },
     {
@@ -144,7 +144,7 @@
       "weight": 0,
       "location": "",
       "description": "BYPASS CTF 2026–27 is a cybersecurity Capture the Flag competition hosted by Army Institute of Technology (AIT), Pune, India.\r\n\r\nRound 1: Online qualifier — 36 hours, 26–27 December 2026. Worldwide online participation for solo competitors or teams of up to two. Jeopardy-style categories include web security, cryptography, digital forensics, steganography, reverse engineering, OSINT and miscellaneous challenges.\r\n\r\nThe top 30 teams qualify for the onsite grand finale at AIT Pune, on 23–24 January 2027, featuring workshops, networking and a live CTF competition. The published team guidelines require college students with a valid college ID; inter-college and inter-specialization teams are permitted.\r\n\r\nRegister on Unstop before 25 December 2026, 23:30 IST (18:00 UTC). Competition access details will be shared by email. See the official Unstop listing for the rulebook, eligibility, prizes and updates: https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647\r\n\r\nNo flag sharing or collusion is permitted. Participants must follow the organizers’ fair-play rules.",
-      "participants": 2,
+      "participants": 3,
       "isCtftime": true
     },
     {
@@ -208,7 +208,7 @@
       "weight": 0,
       "location": "",
       "description": "THE FINAL EXPLOIT CTF 2026\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n$5,000,000+ IN VOUCHERS & REWARDS\r\n\r\nAiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n• $5 MILLION+ in exclusive rewards.\r\n• 100+ global sponsors and industry leaders.\r\n• 48 hours of real-world cybersecurity challenges.\r\n• 70 teams advancing to the Grand Final in Jordan.\r\n• Exclusive rewards beyond the winning teams.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n100% FREE • ONLINE • WORLDWIDE\r\n\r\nDecember 29–31, 2026\r\n\r\nREGISTER NOW: https://voidteamjo.com/\r\n\r\nDiscord: https://discord.gg/teamvoid\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nDon't just compete. Make history.",
-      "participants": 64,
+      "participants": 65,
       "isCtftime": true
     },
     {
