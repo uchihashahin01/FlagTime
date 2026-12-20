@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T03:14:08.503Z",
+  "generatedAt": "2026-12-20T11:29:20.786Z",
   "source": "ctftime.org",
   "count": 33,
   "events": [
@@ -96,7 +96,7 @@
       "weight": 0,
       "location": "",
       "description": "Google Developer Groups On Campus RVCE presents Sherlock'd, a mystery themed Capture The Flag (CTF) challenge where every flag is a piece of evidence and every challenge is a lead waiting to be followed.\r\nTeam size: 1-3 members\r\nDiscord server: https://discord.gg/yUwBZqG75X\r\n\r\nSherlock'd will be conducted in two rounds:\r\n\r\nRound 1: Online Qualifier:\r\nDate: 20 December 2026\r\nTimings: 10 AM - 10 PM IST \r\n(UTC: 4:30 AM - 4:30 PM)\r\n\r\nParticipants will compete online through a series of cybersecurity challenges. At the end of Round 1, the top 50 teams will qualify for the final round.\r\n\r\nRound 2: Offline Finale:\r\nDate: 30 January 2027\r\nVenue: RV College of Engineering, Bengaluru\r\n\r\nGather your team, sharpen your skills, and get ready to crack the case. \"The game is afoot!\" ️\r\n\r\nSponsored by: n8n",
-      "participants": 30,
+      "participants": 35,
       "isCtftime": true
     },
     {
@@ -128,7 +128,7 @@
       "weight": 0,
       "location": "",
       "description": "Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year!\r\n\r\nidktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit.\r\n\r\nOVER $39,800 IN ESTIMATED PRIZE VALUE!\r\n\r\nCompete across a variety of cybersecurity categories, including:\r\n\r\n* Binary Exploitation\r\n* Reverse Engineering\r\n* Web\r\n* Cryptography\r\n* Forensics\r\n* OSINT\r\n* Programming (maybe)",
-      "participants": 76,
+      "participants": 80,
       "isCtftime": true
     },
     {
@@ -144,7 +144,7 @@
       "weight": 0,
       "location": "",
       "description": "BYPASS CTF 2026–27 is a cybersecurity Capture the Flag competition hosted by Army Institute of Technology (AIT), Pune, India.\r\n\r\nRound 1: Online qualifier — 36 hours, 26–27 December 2026. Worldwide online participation for solo competitors or teams of up to two. Jeopardy-style categories include web security, cryptography, digital forensics, steganography, reverse engineering, OSINT and miscellaneous challenges.\r\n\r\nThe top 30 teams qualify for the onsite grand finale at AIT Pune, on 23–24 January 2027, featuring workshops, networking and a live CTF competition. The published team guidelines require college students with a valid college ID; inter-college and inter-specialization teams are permitted.\r\n\r\nRegister on Unstop before 25 December 2026, 23:30 IST (18:00 UTC). Competition access details will be shared by email. See the official Unstop listing for the rulebook, eligibility, prizes and updates: https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647\r\n\r\nNo flag sharing or collusion is permitted. Participants must follow the organizers’ fair-play rules.",
-      "participants": 1,
+      "participants": 2,
       "isCtftime": true
     },
     {
@@ -176,7 +176,7 @@
       "weight": 0,
       "location": "",
       "description": "TODO\r\n\r\n---\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
-      "participants": 25,
+      "participants": 26,
       "isCtftime": true
     },
     {
@@ -208,7 +208,7 @@
       "weight": 0,
       "location": "",
       "description": "THE FINAL EXPLOIT CTF 2026\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n$5,000,000+ IN VOUCHERS & REWARDS\r\n\r\nAiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n• $5 MILLION+ in exclusive rewards.\r\n• 100+ global sponsors and industry leaders.\r\n• 48 hours of real-world cybersecurity challenges.\r\n• 70 teams advancing to the Grand Final in Jordan.\r\n• Exclusive rewards beyond the winning teams.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n100% FREE • ONLINE • WORLDWIDE\r\n\r\nDecember 29–31, 2026\r\n\r\nREGISTER NOW: https://voidteamjo.com/\r\n\r\nDiscord: https://discord.gg/teamvoid\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nDon't just compete. Make history.",
-      "participants": 63,
+      "participants": 64,
       "isCtftime": true
     },
     {
@@ -271,7 +271,7 @@
       "format": "Jeopardy",
       "weight": 29.68,
       "location": "",
-      "description": "The New Year's CTF 2027, organized by the Beavers0 team from Grodno State University in Belarus, is a competition that has already become a tradition for many.\r\n\r\nThis year, for the first time, the competition will consist of two stages: the Jeopardy CTF (qualifying stage) and an offline incident response competition (final stage).\r\n\r\nThe qualifying stage will include: Cryptography, Web, Reverse, OSINT, Forensics, Steganography and PWN.\r\n\r\nTeams of 1 to 5 people are eligible to participate.\r\n\r\nPlease register at our website\r\nhttp://ctf-spcs.mf.grsu.by\r\n(Registration deadline: 10 Jan 2026)",
+      "description": "The New Year's CTF 2027, organized by the Beavers0 team from Grodno State University in Belarus, is a competition that has already become a tradition for many.\r\n\r\nThis year, for the first time, the competition will consist of two stages: the Jeopardy CTF (qualifying stage) and an offline incident response competition (final stage).\r\n\r\nThe qualifying stage will include: Cryptography, Web, Reverse, OSINT, Forensics, Steganography and PWN.\r\n\r\nTeams of 1 to 5 people are eligible to participate.\r\n\r\nPlease register at our website\r\nhttp://ctf-spcs.mf.grsu.by\r\n",
       "participants": 0,
       "isCtftime": true
     },
@@ -464,7 +464,7 @@
       "weight": 25,
       "location": "",
       "description": "Null Origin: Beyond the Earth 2027 is CyberHx's International Cybersecurity Space Challenge: a free, online, 12-hour Jeopardy CTF built around space systems.\r\n\r\nChallenges: a space systems track (satellite communication, ground stations, navigation and telemetry) alongside web, cryptography, digital forensics, OSINT and pwn.\r\n\r\n- Free to play\r\n- Online, open to everyone from any country: students, professionals and security enthusiasts\r\n- Teams of 1 to 4 players\r\n- Start: Saturday 27 February 2027, 04:30 UTC (10:00 AM IST)\r\n- Duration: 12 hours\r\n\r\nRegister your team: https://cyberhx.com/beyond-the-earth?registrationform\r\n\r\nEvery registered team gets a verified mission boarding pass and its own referral link. The CTF platform link and the start announcement are sent to registered team captains by email.",
-      "participants": 19,
+      "participants": 20,
       "isCtftime": true
     },
     {
