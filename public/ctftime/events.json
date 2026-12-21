@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:59:07.345Z",
+  "generatedAt": "2026-12-21T00:17:41.848Z",
   "source": "ctftime.org",
   "count": 33,
   "events": [
@@ -128,7 +128,7 @@
       "weight": 0,
       "location": "",
       "description": "Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year!\r\n\r\nidktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit.\r\n\r\nOVER $39,800 IN ESTIMATED PRIZE VALUE!\r\n\r\nCompete across a variety of cybersecurity categories, including:\r\n\r\n* Binary Exploitation\r\n* Reverse Engineering\r\n* Web\r\n* Cryptography\r\n* Forensics\r\n* OSINT\r\n* Programming (maybe)",
-      "participants": 91,
+      "participants": 92,
       "isCtftime": true
     },
     {
@@ -272,7 +272,7 @@
       "weight": 29.68,
       "location": "",
       "description": "The New Year's CTF 2027, organized by the Beavers0 team from Grodno State University in Belarus, is a competition that has already become a tradition for many.\r\n\r\nThis year, for the first time, the competition will consist of two stages: the Jeopardy CTF (qualifying stage) and an offline incident response competition (final stage).\r\n\r\nThe qualifying stage will include: Cryptography, Web, Reverse, OSINT, Forensics, Steganography and PWN.\r\n\r\nTeams of 1 to 5 people are eligible to participate.\r\n\r\nPlease register at our website\r\nhttp://ctf-spcs.mf.grsu.by\r\n",
-      "participants": 0,
+      "participants": 2,
       "isCtftime": true
     },
     {
