@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T00:17:41.848Z",
+  "generatedAt": "2026-12-21T09:58:51.447Z",
   "source": "ctftime.org",
-  "count": 33,
+  "count": 32,
   "events": [
     {
       "id": "ctftime-3475",
@@ -128,7 +128,7 @@
       "weight": 0,
       "location": "",
       "description": "Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year!\r\n\r\nidktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit.\r\n\r\nOVER $39,800 IN ESTIMATED PRIZE VALUE!\r\n\r\nCompete across a variety of cybersecurity categories, including:\r\n\r\n* Binary Exploitation\r\n* Reverse Engineering\r\n* Web\r\n* Cryptography\r\n* Forensics\r\n* OSINT\r\n* Programming (maybe)",
-      "participants": 92,
+      "participants": 98,
       "isCtftime": true
     },
     {
@@ -144,23 +144,7 @@
       "weight": 0,
       "location": "",
       "description": "BYPASS CTF 2026–27 is a cybersecurity Capture the Flag competition hosted by Army Institute of Technology (AIT), Pune, India.\r\n\r\nRound 1: Online qualifier — 36 hours, 26–27 December 2026. Worldwide online participation for solo competitors or teams of up to two. Jeopardy-style categories include web security, cryptography, digital forensics, steganography, reverse engineering, OSINT and miscellaneous challenges.\r\n\r\nThe top 30 teams qualify for the onsite grand finale at AIT Pune, on 23–24 January 2027, featuring workshops, networking and a live CTF competition. The published team guidelines require college students with a valid college ID; inter-college and inter-specialization teams are permitted.\r\n\r\nRegister on Unstop before 25 December 2026, 23:30 IST (18:00 UTC). Competition access details will be shared by email. See the official Unstop listing for the rulebook, eligibility, prizes and updates: https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647\r\n\r\nNo flag sharing or collusion is permitted. Participants must follow the organizers’ fair-play rules.\r\n\r\nWhatsapp: https://chat.whatsapp.com/GMFy9UkfbLkIEo87S003ap",
-      "participants": 6,
-      "isCtftime": true
-    },
-    {
-      "id": "ctftime-3062",
-      "ctftimeId": 3062,
-      "title": "ASIS CTF Finals 2026",
-      "start": "2026-12-27T14:00:00+00:00",
-      "finish": "2026-12-28T14:00:00+00:00",
-      "url": "https://asisctf.com/",
-      "ctftimeUrl": "https://ctftime.org/event/3062/",
-      "logo": "https://ctftime.org//media/events/asis_logo_2.png",
-      "format": "Jeopardy",
-      "weight": 99.38,
-      "location": "",
-      "description": "ASIS CTF Finals 2026",
-      "participants": 0,
+      "participants": 9,
       "isCtftime": true
     },
     {
@@ -176,7 +160,7 @@
       "weight": 0,
       "location": "",
       "description": "TODO\r\n\r\n---\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
-      "participants": 27,
+      "participants": 29,
       "isCtftime": true
     },
     {
@@ -208,7 +192,7 @@
       "weight": 0,
       "location": "",
       "description": "THE FINAL EXPLOIT CTF 2026\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n$5,000,000+ IN VOUCHERS & REWARDS\r\n\r\nAiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n• $5 MILLION+ in exclusive rewards.\r\n• 100+ global sponsors and industry leaders.\r\n• 48 hours of real-world cybersecurity challenges.\r\n• 70 teams advancing to the Grand Final in Jordan.\r\n• Exclusive rewards beyond the winning teams.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n100% FREE • ONLINE • WORLDWIDE\r\n\r\nDecember 29–31, 2026\r\n\r\nREGISTER NOW: https://voidteamjo.com/\r\n\r\nDiscord: https://discord.gg/teamvoid\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nDon't just compete. Make history.",
-      "participants": 65,
+      "participants": 68,
       "isCtftime": true
     },
     {
@@ -224,7 +208,7 @@
       "weight": 25,
       "location": "",
       "description": "GaianSpace CTF, hosted by GaianSpace!\r\nChallenges to secure ground and space systems through Web, Pwn, Forensics, Reverse, Network, Crypto and more.\r\nVaried difficulties ensure fun for all skill levels. Hack the cosmos with us!\r\n\r\nLocation: Online\r\nEvent format: Jeopardy\r\n\r\nEvent start datetime: 2027.01.02 6:00pm (UTC)\r\nEvent finish datetime: 2027.01.03 6:00pm (UTC)\r\nDuration: 24 hours\r\n\r\nPrizes: 1st Place, 2nd Place, 3rd Place, Write-up Prizes",
-      "participants": 9,
+      "participants": 10,
       "isCtftime": true
     },
     {
@@ -256,7 +240,7 @@
       "weight": 50,
       "location": "",
       "description": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc.\r\n\r\nJoin the event discord server: https://discord.gg/4mQP8Tk3JE\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
-      "participants": 6,
+      "participants": 7,
       "isCtftime": true
     },
     {
@@ -272,7 +256,7 @@
       "weight": 29.68,
       "location": "",
       "description": "The New Year's CTF 2027, organized by the Beavers0 team from Grodno State University in Belarus, is a competition that has already become a tradition for many.\r\n\r\nThis year, for the first time, the competition will consist of two stages: the Jeopardy CTF (qualifying stage) and an offline incident response competition (final stage).\r\n\r\nThe qualifying stage will include: Cryptography, Web, Reverse, OSINT, Forensics, Steganography and PWN.\r\n\r\nTeams of 1 to 5 people are eligible to participate.\r\n\r\nPlease register at our website\r\nhttp://ctf-spcs.mf.grsu.by\r\n",
-      "participants": 2,
+      "participants": 3,
       "isCtftime": true
     },
     {
