@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T09:46:06.776Z",
+  "generatedAt": "2026-12-22T18:38:36.627Z",
   "source": "ctftime.org",
-  "count": 32,
+  "count": 34,
   "events": [
     {
       "id": "ctftime-3475",
@@ -128,7 +128,7 @@
       "weight": 0,
       "location": "",
       "description": "Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year!\r\n\r\nidktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit.\r\n\r\nOVER $39,800 IN ESTIMATED PRIZE VALUE!\r\n\r\nCompete across a variety of cybersecurity categories, including:\r\n\r\n* Binary Exploitation\r\n* Reverse Engineering\r\n* Web\r\n* Cryptography\r\n* Forensics\r\n* OSINT\r\n* Programming (maybe)",
-      "participants": 120,
+      "participants": 127,
       "isCtftime": true
     },
     {
@@ -144,7 +144,7 @@
       "weight": 0,
       "location": "",
       "description": "BYPASS CTF 2026–27 is a cybersecurity Capture the Flag competition hosted by Army Institute of Technology (AIT), Pune, India.\r\n\r\nRound 1: Online qualifier — 36 hours, 26–27 December 2026. Worldwide online participation for solo competitors or teams of up to two. Jeopardy-style categories include web security, cryptography, digital forensics, steganography, reverse engineering, OSINT and miscellaneous challenges.\r\n\r\nThe top 30 teams qualify for the onsite grand finale at AIT Pune, on 23–24 January 2027, featuring workshops, networking and a live CTF competition. The published team guidelines require college students with a valid college ID; inter-college and inter-specialization teams are permitted.\r\n\r\nRegister on Unstop before 25 December 2026, 23:30 IST (18:00 UTC). Competition access details will be shared by email. See the official Unstop listing for the rulebook, eligibility, prizes and updates: https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647\r\n\r\nNo flag sharing or collusion is permitted. Participants must follow the organizers’ fair-play rules.\r\n\r\nWhatsapp: https://chat.whatsapp.com/GMFy9UkfbLkIEo87S003ap",
-      "participants": 13,
+      "participants": 19,
       "isCtftime": true
     },
     {
@@ -160,7 +160,7 @@
       "weight": 0,
       "location": "",
       "description": "TODO\r\n\r\n---\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
-      "participants": 31,
+      "participants": 34,
       "isCtftime": true
     },
     {
@@ -192,7 +192,7 @@
       "weight": 0,
       "location": "",
       "description": "THE FINAL EXPLOIT CTF 2026\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n$5,000,000+ IN VOUCHERS & REWARDS\r\n\r\nAiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n• $5 MILLION+ in exclusive rewards.\r\n• 100+ global sponsors and industry leaders.\r\n• 48 hours of real-world cybersecurity challenges.\r\n• 70 teams advancing to the Grand Final in Jordan.\r\n• Exclusive rewards beyond the winning teams.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n100% FREE • ONLINE • WORLDWIDE\r\n\r\nDecember 29–31, 2026\r\n\r\nREGISTER NOW: https://voidteamjo.com/\r\n\r\nDiscord: https://discord.gg/teamvoid\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nDon't just compete. Make history.",
-      "participants": 72,
+      "participants": 74,
       "isCtftime": true
     },
     {
@@ -256,7 +256,7 @@
       "weight": 29.68,
       "location": "",
       "description": "The New Year's CTF 2027, organized by the Beavers0 team from Grodno State University in Belarus, is a competition that has already become a tradition for many.\r\n\r\nThis year, for the first time, the competition will consist of two stages: the Jeopardy CTF (qualifying stage) and an offline incident response competition (final stage).\r\n\r\nThe qualifying stage will include: Cryptography, Web, Reverse, OSINT, Forensics, Steganography and PWN.\r\n\r\nTeams of 1 to 5 people are eligible to participate.\r\n\r\nPlease register at our website\r\nhttp://ctf-spcs.mf.grsu.by\r\n",
-      "participants": 4,
+      "participants": 5,
       "isCtftime": true
     },
     {
@@ -304,7 +304,7 @@
       "weight": 0,
       "location": "France, Dijon",
       "description": "Black Owl is a 4-hour onsite Jeopardy CTF organized by Polybreach, the cybersecurity student association of Polytech Dijon (France). The 2027 edition is the third one and welcomes 250 players in teams of 4.\r\n\r\nTwo tracks are available: Beginner and Advanced. Challenges cover web, crypto, forensics, reverse engineering, pwn and, new this year, a dedicated hardware category with its own prize. The competition runs on the Root-Me PRO platform.\r\n\r\nThe day starts with talks in the morning, followed by the CTF from 13:30 to 17:30 (Paris time). The scoreboard is anonymized and frozen during the last hour, then revealed at the closing ceremony.\r\n\r\nParticipation is onsite only, in Dijon. Registration is per team on the official website.\r\n\r\nA special thank you to our sponsors and partners\r\nWe would like to express our sincere gratitude to all our sponsors and partners for their trust, generosity, and commitment to the cybersecurity community. Their invaluable support makes Black Owl 2027 possible and allows us to offer an unforgettable experience to all participants.\r\n\r\nA special thank you to:\r\n- Polytech Dijon\r\n- Les Moulins du Dev\r\n- IT-Gnosis\r\n- Root-Me PRO\r\n- Thunot Conseils\r\n- N-CyberExpertise\r\n- LCL\r\n- Emblem Dijon\r\n- o2switch\r\n- S.T. Dupont\r\n- Crous Bourgogne-Franche-Comté\r\n\r\nThanks to their support, we are able to bring together students, cybersecurity enthusiasts, and professionals for a day of learning, networking, and competition.",
-      "participants": 0,
+      "participants": 1,
       "isCtftime": true
     },
     {
@@ -404,6 +404,22 @@
       "isCtftime": true
     },
     {
+      "id": "ctftime-3560",
+      "ctftimeId": 3560,
+      "title": "B3alth Cyber Warfare 2027",
+      "start": "2027-02-05T19:00:00+00:00",
+      "finish": "2027-02-06T07:00:00+00:00",
+      "url": "https://warfare.b3alth.space/",
+      "ctftimeUrl": "https://ctftime.org/event/3560/",
+      "logo": "https://ctftime.org//media/events/cw_badge.png",
+      "format": "Attack-Defense",
+      "weight": 0,
+      "location": "",
+      "description": "B3alth Cyber Warfare 2027 is a 12-hour international Attack-Defense CTF organised by B3alth S3ciety in partnership with Cyber Chief Circle, hosted on G24Sec.\r\n\r\nEvery team runs three vulnerable services and attacks the same services on every other team. Flags rotate every round. Your score combines attack points, defence points and service availability, so patch fast and keep your services up.\r\n\r\n**Format**\r\n- Online Attack-Defense, open internationally\r\n- Teams of exactly 5 members (roster locks before check-in)\r\n- Flag format: b3s{...}\r\n- Free entry\r\n- Prizes: to be announced\r\n\r\n**Schedule (UTC)**\r\n- Registration closes: 4 Feb 2027, 20:59 (23:59 EAT)\r\n- Start: 5 Feb 2027, 19:00 (22:00 EAT)\r\n- End: 6 Feb 2027, 07:00 (10:00 EAT)\r\n\r\nRegister: https://warfare.b3alth.space (uses a G24Sec account)\r\nRules: https://warfare.b3alth.space/rules\r\n\r\nApproved teams receive arena and VPN access instructions after check-in.\r\n\r\nOrganised by B3alth S3ciety x Cyber Chief Circle. Hosted on G24Sec. Partner: Nirvana Labs.",
+      "participants": 0,
+      "isCtftime": true
+    },
+    {
       "id": "ctftime-3515",
       "ctftimeId": 3515,
       "title": "LA CTF 2027",
@@ -432,6 +448,22 @@
       "weight": 0,
       "location": "ENSIBS, Vannes",
       "description": "Le GCC CTF est de retour en 2027 dans un format en présentiel où l'IA est interdite. Par équipe de 5, résolvez des challenges dans les catégories suivantes : Crypto, Forensic, Misc, OSINT, Reverse, Pentest (AD & Linux), Pwn, Web.",
+      "participants": 0,
+      "isCtftime": true
+    },
+    {
+      "id": "ctftime-3561",
+      "ctftimeId": 3561,
+      "title": "FluffyOtterCTF",
+      "start": "2027-02-26T04:00:00+00:00",
+      "finish": "2027-02-28T16:00:00+00:00",
+      "url": "http://fluffyotterc.tf/",
+      "ctftimeUrl": "https://ctftime.org/event/3561/",
+      "logo": "https://ctftime.org//media/events/foctf_logo.jpeg",
+      "format": "Jeopardy",
+      "weight": 0,
+      "location": "",
+      "description": "FluffyOtterCTF will be hosting its inaugural season in 2027! The FluffyOtter team, along with its otter overlords, is delighted to welcome you to a weekend of hack-ing, rev-ing and pwn-ing!\r\n\r\nThe organising team was brought together by shared goals of improving opportunities and accessibility for the world’s youth in cybersecurity and tech-related industries. Thus, this year’s challenges are specially tailored for beginners. However, we encourage participants of all backgrounds and skill levels to join and have fun (how can you resist our alluring otters?).\r\n\r\nMedium: Online\r\nDate: 26th - 28th February 2027\r\n\r\nNote: We're looking for sponsors! Please contact us at admin@fluffyotterc.tf",
       "participants": 0,
       "isCtftime": true
     },
