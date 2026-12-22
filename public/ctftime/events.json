@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:31:05.115Z",
+  "generatedAt": "2026-12-22T09:46:06.776Z",
   "source": "ctftime.org",
   "count": 32,
   "events": [
@@ -128,7 +128,7 @@
       "weight": 0,
       "location": "",
       "description": "Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year!\r\n\r\nidktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit.\r\n\r\nOVER $39,800 IN ESTIMATED PRIZE VALUE!\r\n\r\nCompete across a variety of cybersecurity categories, including:\r\n\r\n* Binary Exploitation\r\n* Reverse Engineering\r\n* Web\r\n* Cryptography\r\n* Forensics\r\n* OSINT\r\n* Programming (maybe)",
-      "participants": 113,
+      "participants": 120,
       "isCtftime": true
     },
     {
@@ -144,7 +144,7 @@
       "weight": 0,
       "location": "",
       "description": "BYPASS CTF 2026–27 is a cybersecurity Capture the Flag competition hosted by Army Institute of Technology (AIT), Pune, India.\r\n\r\nRound 1: Online qualifier — 36 hours, 26–27 December 2026. Worldwide online participation for solo competitors or teams of up to two. Jeopardy-style categories include web security, cryptography, digital forensics, steganography, reverse engineering, OSINT and miscellaneous challenges.\r\n\r\nThe top 30 teams qualify for the onsite grand finale at AIT Pune, on 23–24 January 2027, featuring workshops, networking and a live CTF competition. The published team guidelines require college students with a valid college ID; inter-college and inter-specialization teams are permitted.\r\n\r\nRegister on Unstop before 25 December 2026, 23:30 IST (18:00 UTC). Competition access details will be shared by email. See the official Unstop listing for the rulebook, eligibility, prizes and updates: https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647\r\n\r\nNo flag sharing or collusion is permitted. Participants must follow the organizers’ fair-play rules.\r\n\r\nWhatsapp: https://chat.whatsapp.com/GMFy9UkfbLkIEo87S003ap",
-      "participants": 10,
+      "participants": 13,
       "isCtftime": true
     },
     {
@@ -160,7 +160,7 @@
       "weight": 0,
       "location": "",
       "description": "TODO\r\n\r\n---\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
-      "participants": 29,
+      "participants": 31,
       "isCtftime": true
     },
     {
@@ -384,7 +384,7 @@
       "weight": 0,
       "location": "",
       "description": "Heads up: the CTF starts at 20:00 Paris time (19:00 UTC).\r\nJoin our Discord: https://discord.gg/Wq6qsWnFfA\r\n\r\nHackDay is a French cybersecurity CTF for students, organised for the 6th year by ESIEESPACE, the student association of ESIEE Paris.\r\n\r\nOnline qualifications: from Friday 29 January 2027, 20:00, to Sunday 31 January 2027, 20:00 (Paris time).\r\nRegistration opens soon on https://hackday.fr/\r\n\r\nThe 25 best teams will be invited to the on-site final at ESIEE Paris (Noisy-le-Grand, France) on 12-13 March 2027.\r\n\r\nCategories: Crypto, Forensics, Hardware, Web, Pwn, Reverse, Steganography, OSINT and more.\r\n\r\nPrizes worth €7,000 for the finalists, including cash prizes and professional certifications.",
-      "participants": 0,
+      "participants": 1,
       "isCtftime": true
     },
     {
