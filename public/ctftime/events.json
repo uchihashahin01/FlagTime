@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:41:23.336Z",
+  "generatedAt": "2026-12-22T02:31:05.115Z",
   "source": "ctftime.org",
   "count": 32,
   "events": [
@@ -128,7 +128,7 @@
       "weight": 0,
       "location": "",
       "description": "Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year!\r\n\r\nidktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit.\r\n\r\nOVER $39,800 IN ESTIMATED PRIZE VALUE!\r\n\r\nCompete across a variety of cybersecurity categories, including:\r\n\r\n* Binary Exploitation\r\n* Reverse Engineering\r\n* Web\r\n* Cryptography\r\n* Forensics\r\n* OSINT\r\n* Programming (maybe)",
-      "participants": 108,
+      "participants": 113,
       "isCtftime": true
     },
     {
@@ -192,7 +192,7 @@
       "weight": 0,
       "location": "",
       "description": "THE FINAL EXPLOIT CTF 2026\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n$5,000,000+ IN VOUCHERS & REWARDS\r\n\r\nAiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n• $5 MILLION+ in exclusive rewards.\r\n• 100+ global sponsors and industry leaders.\r\n• 48 hours of real-world cybersecurity challenges.\r\n• 70 teams advancing to the Grand Final in Jordan.\r\n• Exclusive rewards beyond the winning teams.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n100% FREE • ONLINE • WORLDWIDE\r\n\r\nDecember 29–31, 2026\r\n\r\nREGISTER NOW: https://voidteamjo.com/\r\n\r\nDiscord: https://discord.gg/teamvoid\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nDon't just compete. Make history.",
-      "participants": 71,
+      "participants": 72,
       "isCtftime": true
     },
     {
@@ -240,7 +240,7 @@
       "weight": 50,
       "location": "",
       "description": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc.\r\n\r\nJoin the event discord server: https://discord.gg/4mQP8Tk3JE\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
-      "participants": 8,
+      "participants": 9,
       "isCtftime": true
     },
     {
@@ -272,7 +272,7 @@
       "weight": 0,
       "location": "",
       "description": "JordanSec CTF 2027 | Online Qualifiers\r\n\r\nGet ready for JordanSec CTF, an international cybersecurity competition organized by JordanSec, Jordan's #1 cybersecurity team.\r\n\r\nExperience challenging real-world scenarios, realistic attack simulations, and advanced challenges designed to push your skills to the limit.\r\n\r\nCompete against teams worldwide for massive cash prizes and valuable physical rewards.\r\n\r\nThe top teams from the online qualifiers will advance to the on-site Grand Finals in Jordan.\r\n\r\nReal Scenarios. Real Challenges. Real Competition.\r\n\r\nEvent Url : https://labs.rsec.uk/events/jordansec-ctf\r\n\r\nTeam website : https://jordansec.org",
-      "participants": 2,
+      "participants": 3,
       "isCtftime": true
     },
     {
