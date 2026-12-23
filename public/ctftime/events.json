@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:38:36.627Z",
+  "generatedAt": "2026-12-23T00:57:05.166Z",
   "source": "ctftime.org",
   "count": 34,
   "events": [
@@ -128,7 +128,7 @@
       "weight": 0,
       "location": "",
       "description": "Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year!\r\n\r\nidktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit.\r\n\r\nOVER $39,800 IN ESTIMATED PRIZE VALUE!\r\n\r\nCompete across a variety of cybersecurity categories, including:\r\n\r\n* Binary Exploitation\r\n* Reverse Engineering\r\n* Web\r\n* Cryptography\r\n* Forensics\r\n* OSINT\r\n* Programming (maybe)",
-      "participants": 127,
+      "participants": 136,
       "isCtftime": true
     },
     {
@@ -160,7 +160,7 @@
       "weight": 0,
       "location": "",
       "description": "TODO\r\n\r\n---\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
-      "participants": 34,
+      "participants": 36,
       "isCtftime": true
     },
     {
@@ -192,7 +192,7 @@
       "weight": 0,
       "location": "",
       "description": "THE FINAL EXPLOIT CTF 2026\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n$5,000,000+ IN VOUCHERS & REWARDS\r\n\r\nAiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n• $5 MILLION+ in exclusive rewards.\r\n• 100+ global sponsors and industry leaders.\r\n• 48 hours of real-world cybersecurity challenges.\r\n• 70 teams advancing to the Grand Final in Jordan.\r\n• Exclusive rewards beyond the winning teams.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n100% FREE • ONLINE • WORLDWIDE\r\n\r\nDecember 29–31, 2026\r\n\r\nREGISTER NOW: https://voidteamjo.com/\r\n\r\nDiscord: https://discord.gg/teamvoid\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nDon't just compete. Make history.",
-      "participants": 74,
+      "participants": 75,
       "isCtftime": true
     },
     {
@@ -416,7 +416,7 @@
       "weight": 0,
       "location": "",
       "description": "B3alth Cyber Warfare 2027 is a 12-hour international Attack-Defense CTF organised by B3alth S3ciety in partnership with Cyber Chief Circle, hosted on G24Sec.\r\n\r\nEvery team runs three vulnerable services and attacks the same services on every other team. Flags rotate every round. Your score combines attack points, defence points and service availability, so patch fast and keep your services up.\r\n\r\n**Format**\r\n- Online Attack-Defense, open internationally\r\n- Teams of exactly 5 members (roster locks before check-in)\r\n- Flag format: b3s{...}\r\n- Free entry\r\n- Prizes: to be announced\r\n\r\n**Schedule (UTC)**\r\n- Registration closes: 4 Feb 2027, 20:59 (23:59 EAT)\r\n- Start: 5 Feb 2027, 19:00 (22:00 EAT)\r\n- End: 6 Feb 2027, 07:00 (10:00 EAT)\r\n\r\nRegister: https://warfare.b3alth.space (uses a G24Sec account)\r\nRules: https://warfare.b3alth.space/rules\r\n\r\nApproved teams receive arena and VPN access instructions after check-in.\r\n\r\nOrganised by B3alth S3ciety x Cyber Chief Circle. Hosted on G24Sec. Partner: Nirvana Labs.",
-      "participants": 0,
+      "participants": 1,
       "isCtftime": true
     },
     {
