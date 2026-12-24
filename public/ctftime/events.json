@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T09:44:35.399Z",
+  "generatedAt": "2026-12-24T18:11:22.773Z",
   "source": "ctftime.org",
-  "count": 33,
+  "count": 36,
   "events": [
     {
       "id": "ctftime-3475",
@@ -116,6 +116,22 @@
       "isCtftime": true
     },
     {
+      "id": "ctftime-3554",
+      "ctftimeId": 3554,
+      "title": "RE:UN10N CTF - Expedition Version",
+      "start": "2026-12-25T13:00:00+00:00",
+      "finish": "2026-12-26T13:00:00+00:00",
+      "url": "https://reun10n.2026.ctf.onl/",
+      "ctftimeUrl": "https://ctftime.org/event/3554/",
+      "logo": "https://ctftime.org//media/events/2026.jpeg",
+      "format": "Hack quest",
+      "weight": 0,
+      "location": "",
+      "description": "CTF Expedition is an online Jeopardy-style CTF with a twist, introducing resource management and strategic decision-making into traditional CTF gameplay. Teams must manage their limited energy to unlock challenges, explore different paths and progress throughout the competition.\r\n\r\nThe CTF covers various technical categories, including Web, Pwn, Reverse Engineering, Cryptography, Forensics, Hash Cracking and Miscellaneous. It also accommodates different levels of AI usage through three participation categories: Human, Humanoid and Cyborg.\r\n\r\n1 team - maximum 3 players\r\n",
+      "participants": 4,
+      "isCtftime": true
+    },
+    {
       "id": "ctftime-3429",
       "ctftimeId": 3429,
       "title": "idktheCTF 2026",
@@ -128,7 +144,7 @@
       "weight": 0,
       "location": "",
       "description": "Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year!\r\n\r\nidktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit.\r\n\r\nOVER $39,800 IN ESTIMATED PRIZE VALUE!\r\n\r\nCompete across a variety of cybersecurity categories, including:\r\n\r\n* Binary Exploitation\r\n* Reverse Engineering\r\n* Web\r\n* Cryptography\r\n* Forensics\r\n* OSINT\r\n* Programming (maybe)",
-      "participants": 156,
+      "participants": 164,
       "isCtftime": true
     },
     {
@@ -144,7 +160,7 @@
       "weight": 0,
       "location": "",
       "description": "BYPASS CTF 2026–27 is a cybersecurity Capture the Flag competition hosted by Army Institute of Technology (AIT), Pune, India.\r\n\r\nRound 1: Online qualifier — 36 hours, 26–27 December 2026. Worldwide online participation for solo competitors or teams of up to two. Jeopardy-style categories include web security, cryptography, digital forensics, steganography, reverse engineering, OSINT and miscellaneous challenges.\r\n\r\nThe top 30 teams qualify for the onsite grand finale at AIT Pune, on 23–24 January 2027, featuring workshops, networking and a live CTF competition. The published team guidelines require college students with a valid college ID; inter-college and inter-specialization teams are permitted.\r\n\r\nRegister on Unstop before 25 December 2026, 23:30 IST (18:00 UTC). Competition access details will be shared by email. See the official Unstop listing for the rulebook, eligibility, prizes and updates: https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647\r\n\r\nNo flag sharing or collusion is permitted. Participants must follow the organizers’ fair-play rules.\r\n\r\nWhatsapp: https://chat.whatsapp.com/GMFy9UkfbLkIEo87S003ap",
-      "participants": 28,
+      "participants": 30,
       "isCtftime": true
     },
     {
@@ -192,7 +208,23 @@
       "weight": 0,
       "location": "",
       "description": "THE FINAL EXPLOIT CTF 2026\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n$5,000,000+ IN VOUCHERS & REWARDS\r\n\r\nAiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n• $5 MILLION+ in exclusive rewards.\r\n• 100+ global sponsors and industry leaders.\r\n• 48 hours of real-world cybersecurity challenges.\r\n• 70 teams advancing to the Grand Final in Jordan.\r\n• Exclusive rewards beyond the winning teams.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n100% FREE • ONLINE • WORLDWIDE\r\n\r\nDecember 29–31, 2026\r\n\r\nREGISTER NOW: https://voidteamjo.com/\r\n\r\nDiscord: https://discord.gg/teamvoid\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nDon't just compete. Make history.",
-      "participants": 79,
+      "participants": 80,
+      "isCtftime": true
+    },
+    {
+      "id": "ctftime-3564",
+      "ctftimeId": 3564,
+      "title": "RedRoom",
+      "start": "2026-12-30T13:00:00+00:00",
+      "finish": "2026-12-31T13:00:00+00:00",
+      "url": "https://red-room-website.vercel.app/",
+      "ctftimeUrl": "https://ctftime.org/event/3564/",
+      "logo": "https://ctftime.org//media/events/redroom-logo-dark.jpg",
+      "format": "Attack-Defense",
+      "weight": 0,
+      "location": "Tunisia, Sousse",
+      "description": "REDROOM is a 21-hour, on-site, team-based cybersecurity competition held on 30–31 January 2027 at Annexe ISITCom, Hammam Sousse, Tunisia. Teams of three participants compete through offensive and defensive cybersecurity challenges.\r\n\r\nThe competition features Attack & Defence, where teams protect their own server instances while attacking opponents' infrastructure, and King of the Hill, where teams compete to gain and maintain control of a shared machine. Additional activities include an Escape Room and an Alternate Reality Game (ARG), involving technical challenges, investigation and problem-solving.\r\n\r\nThe competition is organized by Securinets ISITCom. Sponsors and partners: [Add confirmed sponsor names].",
+      "participants": 0,
       "isCtftime": true
     },
     {
@@ -256,7 +288,7 @@
       "weight": 0,
       "location": "",
       "description": "JordanSec CTF 2027 | Online Qualifiers\r\n\r\nGet ready for JordanSec CTF, an international cybersecurity competition organized by JordanSec, Jordan's #1 cybersecurity team.\r\n\r\nExperience challenging real-world scenarios, realistic attack simulations, and advanced challenges designed to push your skills to the limit.\r\n\r\nCompete against teams worldwide for massive cash prizes and valuable physical rewards.\r\n\r\nThe top teams from the online qualifiers will advance to the on-site Grand Finals in Jordan.\r\n\r\nReal Scenarios. Real Challenges. Real Competition.\r\n\r\nEvent Url : https://labs.rsec.uk/events/jordansec-ctf\r\n\r\nTeam website : https://jordansec.org",
-      "participants": 3,
+      "participants": 6,
       "isCtftime": true
     },
     {
@@ -292,6 +324,22 @@
       "isCtftime": true
     },
     {
+      "id": "ctftime-3562",
+      "ctftimeId": 3562,
+      "title": "KnightCTF 2027",
+      "start": "2027-01-20T15:00:00+00:00",
+      "finish": "2027-01-21T15:00:00+00:00",
+      "url": "https://2027.knightctf.com/",
+      "ctftimeUrl": "https://ctftime.org/event/3562/",
+      "logo": "https://ctftime.org//media/events/knightctf-logo_1.png",
+      "format": "Jeopardy",
+      "weight": 27.68,
+      "location": "",
+      "description": "KnightCTF 2027 is an international Jeopardy-style Capture The Flag (CTF) competition organized by Knight Squad from Bangladesh.\r\n\r\nThe competition is designed for cybersecurity enthusiasts, students, professionals, and CTF players of all skill levels. Participants will face a variety of challenges across categories such as Web Exploitation, Cryptography, Reverse Engineering, Binary Exploitation (Pwn), Digital Forensics, and more.",
+      "participants": 0,
+      "isCtftime": true
+    },
+    {
       "id": "ctftime-3527",
       "ctftimeId": 3527,
       "title": "2027 Embedded Capture the Flag",
@@ -320,7 +368,7 @@
       "weight": 0,
       "location": "",
       "description": "ENTER THE QUEST. MASTER THE DIGITAL FRONTIER.\r\n\r\nQUESTCON CTF 2027 is a 24-hour international online Jeopardy-style Capture The Flag competition organized by the OWASP Student Chapter, PCCoE, Pune, India.\r\n\r\nThe competition is open to cybersecurity enthusiasts worldwide, from beginners to experienced players.\r\n\r\nEVENT DETAILS\r\n\r\n- Start: 23 January 2027, 10:00 AM IST (04:30 UTC)\r\n- End: 24 January 2027, 10:00 AM IST (04:30 UTC)\r\n- Duration: 24 hours\r\n- Format: Jeopardy\r\n- Mode: Online\r\n- Team Size: 1–5 members\r\n- Registration Deadline: 22 January 2027\r\n\r\nCHALLENGE CATEGORIES\r\n\r\n- Web Security\r\n- Cryptography\r\n- Digital Forensics\r\n- Reverse Engineering\r\n- Binary Exploitation\r\n- OSINT\r\n- Steganography\r\n- AI Security\r\n- Miscellaneous\r\n\r\nPRIZE POOL\r\n\r\nTotal Cash Prize Pool: ₹15,000 INR\r\n\r\n- First Place: ₹7,000\r\n- Second Place: ₹5,000\r\n- Third Place: ₹3,000\r\n\r\nSPONSORS & PARTNERS\r\n\r\n- State Street\r\n- IITB Trust Lab\r\n\r\nREGISTRATION & COMMUNITY\r\n\r\nOfficial Website: https://questcon.ctf7.com/\r\n\r\nRegistration: https://questcon.ctf7.com/console/\r\n\r\nDiscord: https://discord.gg/9BpjC2TxeK\r\n\r\nWhatsApp Community: https://chat.whatsapp.com/E8QvjRPKpu901NczkOG0nh\r\n\r\nLinkedIn: https://in.linkedin.com/company/owasp-student-chapter-pccoe\r\n\r\nCONTACT\r\n\r\nEmail: owasp@pccoepune.org\r\n\r\nThink Beyond Limits. Hack the Challenge. Capture the Flag.",
-      "participants": 2,
+      "participants": 3,
       "isCtftime": true
     },
     {
