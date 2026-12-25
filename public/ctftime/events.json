@@ -1,24 +1,8 @@
 {
-  "generatedAt": "2026-12-24T18:11:22.773Z",
+  "generatedAt": "2026-12-25T01:00:09.872Z",
   "source": "ctftime.org",
-  "count": 36,
+  "count": 35,
   "events": [
-    {
-      "id": "ctftime-3475",
-      "ctftimeId": 3475,
-      "title": "BSides Algiers 2026",
-      "start": "2026-12-17T19:00:00+00:00",
-      "finish": "2026-12-19T07:00:00+00:00",
-      "url": "https://bsides.shellmates.club/",
-      "ctftimeUrl": "https://ctftime.org/event/3475/",
-      "logo": "https://ctftime.org//media/events/image_1.jpg",
-      "format": "Jeopardy",
-      "weight": 22.9,
-      "location": "",
-      "description": "BSides Algiers 2026 CTF, a jeopardy-style CTF featuring intermediate to extreme challenges on reverse-engineering, binary exploitation, cryptography, web security and more.\r\n\r\nOrganized by Shellmates Club.\r\n\r\nInfra sponsored by https://goo.gle/ctfsponsorship\r\n\r\nNote: The CTF will be both onsite and online, but only Algerian teams can play onsite.\r\n\r\nJoin the discord server: https://discord.gg/beHeXGtsB\r\n",
-      "participants": 227,
-      "isCtftime": true
-    },
     {
       "id": "ctftime-3523",
       "ctftimeId": 3523,
@@ -128,13 +112,13 @@
       "weight": 0,
       "location": "",
       "description": "CTF Expedition is an online Jeopardy-style CTF with a twist, introducing resource management and strategic decision-making into traditional CTF gameplay. Teams must manage their limited energy to unlock challenges, explore different paths and progress throughout the competition.\r\n\r\nThe CTF covers various technical categories, including Web, Pwn, Reverse Engineering, Cryptography, Forensics, Hash Cracking and Miscellaneous. It also accommodates different levels of AI usage through three participation categories: Human, Humanoid and Cyborg.\r\n\r\n1 team - maximum 3 players\r\n",
-      "participants": 4,
+      "participants": 6,
       "isCtftime": true
     },
     {
       "id": "ctftime-3429",
       "ctftimeId": 3429,
-      "title": "idktheCTF 2026",
+      "title": "idktheCTF 2026 [$40,000 in prizes!]",
       "start": "2026-12-26T01:00:00+00:00",
       "finish": "2026-12-28T04:59:59+00:00",
       "url": "http://ctf.idktheflag.sh/",
@@ -144,7 +128,7 @@
       "weight": 0,
       "location": "",
       "description": "Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year!\r\n\r\nidktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit.\r\n\r\nOVER $39,800 IN ESTIMATED PRIZE VALUE!\r\n\r\nCompete across a variety of cybersecurity categories, including:\r\n\r\n* Binary Exploitation\r\n* Reverse Engineering\r\n* Web\r\n* Cryptography\r\n* Forensics\r\n* OSINT\r\n* Programming (maybe)",
-      "participants": 164,
+      "participants": 165,
       "isCtftime": true
     },
     {
@@ -160,7 +144,7 @@
       "weight": 0,
       "location": "",
       "description": "BYPASS CTF 2026–27 is a cybersecurity Capture the Flag competition hosted by Army Institute of Technology (AIT), Pune, India.\r\n\r\nRound 1: Online qualifier — 36 hours, 26–27 December 2026. Worldwide online participation for solo competitors or teams of up to two. Jeopardy-style categories include web security, cryptography, digital forensics, steganography, reverse engineering, OSINT and miscellaneous challenges.\r\n\r\nThe top 30 teams qualify for the onsite grand finale at AIT Pune, on 23–24 January 2027, featuring workshops, networking and a live CTF competition. The published team guidelines require college students with a valid college ID; inter-college and inter-specialization teams are permitted.\r\n\r\nRegister on Unstop before 25 December 2026, 23:30 IST (18:00 UTC). Competition access details will be shared by email. See the official Unstop listing for the rulebook, eligibility, prizes and updates: https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647\r\n\r\nNo flag sharing or collusion is permitted. Participants must follow the organizers’ fair-play rules.\r\n\r\nWhatsapp: https://chat.whatsapp.com/GMFy9UkfbLkIEo87S003ap",
-      "participants": 30,
+      "participants": 31,
       "isCtftime": true
     },
     {
@@ -198,7 +182,7 @@
     {
       "id": "ctftime-3511",
       "ctftimeId": 3511,
-      "title": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS",
+      "title": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes",
       "start": "2026-12-29T12:00:00+00:00",
       "finish": "2026-12-31T12:00:00+00:00",
       "url": "https://voidteamjo.com/",
@@ -208,7 +192,7 @@
       "weight": 0,
       "location": "",
       "description": "THE FINAL EXPLOIT CTF 2026\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n$5,000,000+ IN VOUCHERS & REWARDS\r\n\r\nAiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n• $5 MILLION+ in exclusive rewards.\r\n• 100+ global sponsors and industry leaders.\r\n• 48 hours of real-world cybersecurity challenges.\r\n• 70 teams advancing to the Grand Final in Jordan.\r\n• Exclusive rewards beyond the winning teams.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n100% FREE • ONLINE • WORLDWIDE\r\n\r\nDecember 29–31, 2026\r\n\r\nREGISTER NOW: https://voidteamjo.com/\r\n\r\nDiscord: https://discord.gg/teamvoid\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nDon't just compete. Make history.",
-      "participants": 80,
+      "participants": 81,
       "isCtftime": true
     },
     {
@@ -223,7 +207,7 @@
       "format": "Attack-Defense",
       "weight": 0,
       "location": "Tunisia, Sousse",
-      "description": "REDROOM is a 21-hour, on-site, team-based cybersecurity competition held on 30–31 January 2027 at Annexe ISITCom, Hammam Sousse, Tunisia. Teams of three participants compete through offensive and defensive cybersecurity challenges.\r\n\r\nThe competition features Attack & Defence, where teams protect their own server instances while attacking opponents' infrastructure, and King of the Hill, where teams compete to gain and maintain control of a shared machine. Additional activities include an Escape Room and an Alternate Reality Game (ARG), involving technical challenges, investigation and problem-solving.\r\n\r\nThe competition is organized by Securinets ISITCom. Sponsors and partners: [Add confirmed sponsor names].",
+      "description": "REDROOM is a 21-hour, on-site, team-based cybersecurity competition held on 30–31 January 2027 at Annexe ISITCom, Hammam Sousse, Tunisia. Teams of three participants compete through offensive and defensive cybersecurity challenges.\r\n\r\nThe competition features Attack & Defence, where teams protect their own server instances while attacking opponents' infrastructure, and King of the Hill, where teams compete to gain and maintain control of a shared machine. Additional activities include an Escape Room and an Alternate Reality Game (ARG), involving technical challenges, investigation and problem-solving.\r\n\r\nThe competition is organized by Securinets ISITCom.",
       "participants": 0,
       "isCtftime": true
     },
@@ -256,7 +240,7 @@
       "weight": 50,
       "location": "",
       "description": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc.\r\n\r\nLLM assistance will not be allowed.\r\n\r\nJoin the event discord server: https://discord.gg/4mQP8Tk3JE\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
-      "participants": 11,
+      "participants": 12,
       "isCtftime": true
     },
     {
@@ -288,7 +272,7 @@
       "weight": 0,
       "location": "",
       "description": "JordanSec CTF 2027 | Online Qualifiers\r\n\r\nGet ready for JordanSec CTF, an international cybersecurity competition organized by JordanSec, Jordan's #1 cybersecurity team.\r\n\r\nExperience challenging real-world scenarios, realistic attack simulations, and advanced challenges designed to push your skills to the limit.\r\n\r\nCompete against teams worldwide for massive cash prizes and valuable physical rewards.\r\n\r\nThe top teams from the online qualifiers will advance to the on-site Grand Finals in Jordan.\r\n\r\nReal Scenarios. Real Challenges. Real Competition.\r\n\r\nEvent Url : https://labs.rsec.uk/events/jordansec-ctf\r\n\r\nTeam website : https://jordansec.org",
-      "participants": 6,
+      "participants": 7,
       "isCtftime": true
     },
     {
@@ -512,7 +496,7 @@
       "weight": 25,
       "location": "",
       "description": "Null Origin: Beyond the Earth 2027 is CyberHx's International Cybersecurity Space Challenge: a free, online, 12-hour Jeopardy CTF built around space systems.\r\n\r\nChallenges: a space systems track (satellite communication, ground stations, navigation and telemetry) alongside web, cryptography, digital forensics, OSINT and pwn.\r\n\r\n- Free to play\r\n- Online, open to everyone from any country: students, professionals and security enthusiasts\r\n- Teams of 1 to 4 players\r\n- Start: Saturday 27 February 2027, 04:30 UTC (10:00 AM IST)\r\n- Duration: 12 hours\r\n\r\nRegister your team: https://cyberhx.com/beyond-the-earth?registrationform\r\n\r\nEvery registered team gets a verified mission boarding pass and its own referral link. The CTF platform link and the start announcement are sent to registered team captains by email.",
-      "participants": 23,
+      "participants": 27,
       "isCtftime": true
     },
     {
