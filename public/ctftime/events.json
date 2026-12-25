@@ -1,24 +1,8 @@
 {
-  "generatedAt": "2026-12-25T09:47:02.621Z",
+  "generatedAt": "2026-12-25T18:12:39.811Z",
   "source": "ctftime.org",
-  "count": 35,
+  "count": 37,
   "events": [
-    {
-      "id": "ctftime-3523",
-      "ctftimeId": 3523,
-      "title": "Root the Night: OffSec Dubai Chapter CTF 2026",
-      "start": "2026-12-18T14:00:00+00:00",
-      "finish": "2026-12-18T16:00:00+00:00",
-      "url": "https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105",
-      "ctftimeUrl": "https://ctftime.org/event/3523/",
-      "logo": "https://ctftime.org//media/events/2352090.png",
-      "format": "Jeopardy",
-      "weight": 0,
-      "location": "UAE, Dubai",
-      "description": "Root the Night is a two-hour, on-site team CTF hosted by the OffSec UAE Chapter as part of our community night in Dubai. It is open to all skill levels, whether you're working toward your first OffSec certification or already have a few.\r\n\r\nFormat\r\nTeams of up to 3 members get five boot2root machines ranging from Easy to Hard, all going live at 6:00 PM GST. Each machine has a user flag (initial access) and a root flag (full compromise), scored separately, so every bit of progress counts toward the leaderboard.\r\n\r\nAreas covered\r\n- Enumeration and reconnaissance\r\n- Web application exploitation\r\n- Linux and Windows privilege escalation\r\n- Active Directory\r\n\r\nRules\r\nThe use of AI tools (ChatGPT, Claude, Copilot or any other LLM) is strictly banned. Teams found using AI will be disqualified.\r\n\r\nEvent details\r\nDate: 18 December 2026\r\nDoors open: 5:45 PM GST, CTF runs 6:00 PM to 8:00 PM GST, event ends 8:30 PM GST\r\nVenue: in5 Tech, King Salman Bin Abdulaziz Al Saud St, near the Tram Station and Al Sufouh, Dubai, UAE",
-      "participants": 24,
-      "isCtftime": true
-    },
     {
       "id": "ctftime-3520",
       "ctftimeId": 3520,
@@ -112,7 +96,7 @@
       "weight": 0,
       "location": "",
       "description": "CTF Expedition is an online Jeopardy-style CTF with a twist, introducing resource management and strategic decision-making into traditional CTF gameplay. Teams must manage their limited energy to unlock challenges, explore different paths and progress throughout the competition.\r\n\r\nThe CTF covers various technical categories, including Web, Pwn, Reverse Engineering, Cryptography, Forensics, Hash Cracking and Miscellaneous. It also accommodates different levels of AI usage through three participation categories: Human, Humanoid and Cyborg.\r\n\r\n1 team - maximum 3 players\r\n",
-      "participants": 13,
+      "participants": 20,
       "isCtftime": true
     },
     {
@@ -128,7 +112,7 @@
       "weight": 0,
       "location": "",
       "description": "Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year!\r\n\r\nidktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit.\r\n\r\nOVER $39,800 IN ESTIMATED PRIZE VALUE!\r\n\r\nCompete across a variety of cybersecurity categories, including:\r\n\r\n* Binary Exploitation\r\n* Reverse Engineering\r\n* Web\r\n* Cryptography\r\n* Forensics\r\n* OSINT\r\n* Programming (maybe)",
-      "participants": 174,
+      "participants": 190,
       "isCtftime": true
     },
     {
@@ -144,7 +128,7 @@
       "weight": 0,
       "location": "",
       "description": "BYPASS CTF 2026–27 is a cybersecurity Capture the Flag competition hosted by Army Institute of Technology (AIT), Pune, India.\r\n\r\nRound 1: Online qualifier — 36 hours, 26–27 December 2026. Worldwide online participation for solo competitors or teams of up to two. Jeopardy-style categories include web security, cryptography, digital forensics, steganography, reverse engineering, OSINT and miscellaneous challenges.\r\n\r\nThe top 30 teams qualify for the onsite grand finale at AIT Pune, on 23–24 January 2027, featuring workshops, networking and a live CTF competition. The published team guidelines require college students with a valid college ID; inter-college and inter-specialization teams are permitted.\r\n\r\nRegister on Unstop before 25 December 2026, 23:30 IST (18:00 UTC). Competition access details will be shared by email. See the official Unstop listing for the rulebook, eligibility, prizes and updates: https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647\r\n\r\nNo flag sharing or collusion is permitted. Participants must follow the organizers’ fair-play rules.\r\n\r\nWhatsapp: https://chat.whatsapp.com/GMFy9UkfbLkIEo87S003ap",
-      "participants": 32,
+      "participants": 37,
       "isCtftime": true
     },
     {
@@ -160,7 +144,7 @@
       "weight": 0,
       "location": "",
       "description": "TODO\r\n\r\n---\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
-      "participants": 44,
+      "participants": 45,
       "isCtftime": true
     },
     {
@@ -192,7 +176,7 @@
       "weight": 0,
       "location": "",
       "description": "THE FINAL EXPLOIT CTF 2026\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n$5,000,000+ IN VOUCHERS & REWARDS\r\n\r\nAiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n• $5 MILLION+ in exclusive rewards.\r\n• 100+ global sponsors and industry leaders.\r\n• 48 hours of real-world cybersecurity challenges.\r\n• 70 teams advancing to the Grand Final in Jordan.\r\n• Exclusive rewards beyond the winning teams.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n100% FREE • ONLINE • WORLDWIDE\r\n\r\nDecember 29–31, 2026\r\n\r\nREGISTER NOW: https://voidteamjo.com/\r\n\r\nDiscord: https://discord.gg/teamvoid\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nDon't just compete. Make history.",
-      "participants": 84,
+      "participants": 85,
       "isCtftime": true
     },
     {
@@ -340,6 +324,22 @@
       "isCtftime": true
     },
     {
+      "id": "ctftime-3496",
+      "ctftimeId": 3496,
+      "title": "LNMHACKS CTF 2027",
+      "start": "2027-01-22T00:00:00+00:00",
+      "finish": "2027-01-24T00:00:00+00:00",
+      "url": "https://lnmhacks.live/",
+      "ctftimeUrl": "https://ctftime.org/event/3496/",
+      "logo": "https://ctftime.org//media/events/logo_140.png",
+      "format": "Jeopardy",
+      "weight": 0,
+      "location": "",
+      "description": "LNMHacks CTF is a Capture The Flag cybersecurity competition organized as part of LNMHacks, bringing together cybersecurity enthusiasts, ethical hackers, and aspiring security researchers to test their skills through hands-on challenges.\r\n\r\nThe competition will feature challenges across multiple domains, including Web Exploitation, Binary Exploitation (Pwn), Reverse Engineering, Cryptography, Digital Forensics, OSINT, and Miscellaneous. We will also introduce Web3 and Blockchain Security challenges, giving participants an opportunity to explore emerging vulnerabilities and security concepts in decentralized technologies.\r\n\r\nWhether you're a beginner exploring cybersecurity or an experienced CTF player, LNMHacks CTF offers an exciting platform to learn, compete, collaborate, and showcase your problem-solving skills.\r\n\r\nParticipants will compete for exciting prizes, recognition, and an opportunity to connect with the cybersecurity community.\r\n\r\nPowered by our sponsors and partners, who support us in promoting cybersecurity education, practical learning, and the next generation of security professionals.\r\n\r\nGet ready to hack, learn, and conquer. See you at LNMHacks CTF!",
+      "participants": 0,
+      "isCtftime": true
+    },
+    {
       "id": "ctftime-3545",
       "ctftimeId": 3545,
       "title": "QUESTCON CTF 2027",
@@ -416,7 +416,7 @@
       "weight": 28.32,
       "location": "",
       "description": "BITSCTF {2027} is our annual CTF competition organized by BITSkrieg from BITS Goa, India. This flagship event of our annual tech festival, Quark, caters to all skill levels. \r\n\r\nThe event will be fully online without needing to participate offline in any way or form. Challenge authors and core members of BITSkrieg would be forbidden to participate.\r\n\r\nDetails:\r\n- Date: February 5-7, 2027\r\n- Time: 12:00 IST (Feb 5) to 12:00 IST (Feb 7)\r\n- Duration: 48 hours\r\n\r\nCategories include all the generic CTF categories, with possibilities of out-of-the-box new challenges (depends on the time we get to make stuff).\r\n\r\nKey Rules:\r\n1. No Maximum team size\r\n2. Dynamic scoring system\r\n3. Official communication via Discord \r\n4. Valid contact information required for prizes \r\n5. Inappropriate behavior leads to disqualification\r\n6. Administrators' decisions are final\r\n7. Any other information will be shared on Discord.\r\n\r\nFull rules, registration, and Discord link will be available on the official BITSCTF website.\r\n\r\nJoin us to showcase your skills and compete with cybersecurity enthusiasts worldwide!",
-      "participants": 4,
+      "participants": 5,
       "isCtftime": true
     },
     {
@@ -433,6 +433,22 @@
       "location": "",
       "description": "B3alth Cyber Warfare 2027 is a 12-hour international Attack-Defense CTF organised by B3alth S3ciety in partnership with Cyber Chief Circle, hosted on G24Sec.\r\n\r\nEvery team runs three vulnerable services and attacks the same services on every other team. Flags rotate every round. Your score combines attack points, defence points and service availability, so patch fast and keep your services up.\r\n\r\n**Format**\r\n- Online Attack-Defense, open internationally\r\n- Teams of exactly 5 members (roster locks before check-in)\r\n- Flag format: b3s{...}\r\n- Free entry\r\n- Prizes: to be announced\r\n\r\n**Schedule (UTC)**\r\n- Registration closes: 4 Feb 2027, 20:59 (23:59 EAT)\r\n- Start: 5 Feb 2027, 19:00 (22:00 EAT)\r\n- End: 6 Feb 2027, 07:00 (10:00 EAT)\r\n\r\nRegister: https://warfare.b3alth.space (uses a G24Sec account)\r\nRules: https://warfare.b3alth.space/rules\r\n\r\nApproved teams receive arena and VPN access instructions after check-in.\r\n\r\nOrganised by B3alth S3ciety x Cyber Chief Circle. Hosted on G24Sec. Partner: Nirvana Labs.",
       "participants": 1,
+      "isCtftime": true
+    },
+    {
+      "id": "ctftime-3563",
+      "ctftimeId": 3563,
+      "title": "HackYCTF 2027",
+      "start": "2027-02-20T01:00:00+00:00",
+      "finish": "2027-02-21T01:00:00+00:00",
+      "url": "https://ctf.hackyc.cc/",
+      "ctftimeUrl": "https://ctftime.org/event/3563/",
+      "logo": null,
+      "format": "Jeopardy",
+      "weight": 0,
+      "location": "",
+      "description": "HackYCTF is not a beginner friendly CTF. It is designed for experienced & skilled players to enhance their skills. \r\n\r\nAs so, AI/LLMs of any kind is banned with our own anti-cheat measures, and any decision (e.g. bans) from the organiser is final.\r\n\r\nThere are a few easy challenges to get you started, but most of the board is medium, hard and insane challenges.\r\n\r\n\r\nDivisions\r\nHigh School is for current year high-school students in Australia and New Zealand. Register with your school email address. Accounts without a school email will be moved to Open.\r\n\r\nOpen is for everyone else.\r\n\r\n\r\nDifficulty\r\n3 easy, 11 medium, 13 hard, and 3 insane challenges. \r\nChallenges may relate to recent public CVEs.\r\n\r\nCategories\r\nWeb, crypto, forensics, reverse engineering, steganography, OSINT, and miscellaneous.\r\n\r\nChallenges are released in waves.\r\n\r\n\r\n\r\nDisclaimer\r\nWe are not associated to the hackysecurity organisation in any way.\r\n\r\nThe name \"HACKYCTF\" originates from our ctf creator HackYC's name. \r\nHackYCTF is not a typo :)\r\n\r\n",
+      "participants": 0,
       "isCtftime": true
     },
     {
@@ -496,7 +512,7 @@
       "weight": 25,
       "location": "",
       "description": "Null Origin: Beyond the Earth 2027 is CyberHx's International Cybersecurity Space Challenge: a free, online, 12-hour Jeopardy CTF built around space systems.\r\n\r\nChallenges: a space systems track (satellite communication, ground stations, navigation and telemetry) alongside web, cryptography, digital forensics, OSINT and pwn.\r\n\r\n- Free to play\r\n- Online, open to everyone from any country: students, professionals and security enthusiasts\r\n- Teams of 1 to 4 players\r\n- Start: Saturday 27 February 2027, 04:30 UTC (10:00 AM IST)\r\n- Duration: 12 hours\r\n\r\nRegister your team: https://cyberhx.com/beyond-the-earth?registrationform\r\n\r\nEvery registered team gets a verified mission boarding pass and its own referral link. The CTF platform link and the start announcement are sent to registered team captains by email.",
-      "participants": 33,
+      "participants": 35,
       "isCtftime": true
     },
     {
@@ -561,6 +577,22 @@
       "location": "",
       "description": "A CTF created as a joint effort between Sweden's intelligence organizations:\r\n* Swedish Military Intelligence and Security Service (MUST)\r\n* Swedish Security Services (SÄPO)\r\n* National Defence Radio Establishment (FRA)\r\n\r\nThe CTF will consist of 24 challenges and will be open for 8 hours, between 12:00 and 20:00 local time. \r\n\r\nThe CTF is not a first-blood competition but uses weight based scoring.\r\n\r\nCategories: crypto, web, pwn, reverse, forensics, programming, misc\r\n\r\nCTF information, challenge descriptions, etc. will be presented mainly in Swedish.",
       "participants": 3,
+      "isCtftime": true
+    },
+    {
+      "id": "ctftime-3565",
+      "ctftimeId": 3565,
+      "title": "VolgaCTF 2027 Qualifier",
+      "start": "2027-03-27T13:00:00+00:00",
+      "finish": "2027-03-28T13:00:00+00:00",
+      "url": "https://volgactf.ru/en/volgactf-2027/qualifier/",
+      "ctftimeUrl": "https://ctftime.org/event/3565/",
+      "logo": "https://ctftime.org//media/events/volgactf_2026_logo_1.png",
+      "format": "Jeopardy",
+      "weight": 0,
+      "location": "",
+      "description": "VolgaCTF is an international interuniversity cybersecurity competition organised by a group of IT enthusiasts in collaboration with the Institute of Informatics, Mathematics and Electronics of Samara University.\r\n\r\nVolgaCTF 2027 Qualifier is an online competition. Top teams will be invited to participate in VolgaCTF 2027 Final, which will be held in Samara, Russia on September 13-17.\r\n\r\nSign-up will be opened on March 1st.",
+      "participants": 0,
       "isCtftime": true
     }
   ]
