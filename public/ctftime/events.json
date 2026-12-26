@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:13:36.141Z",
+  "generatedAt": "2026-12-26T21:17:13.021Z",
   "source": "ctftime.org",
   "count": 34,
   "events": [
@@ -96,7 +96,7 @@
       "weight": 0,
       "location": "",
       "description": "TODO\r\n\r\n---\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
-      "participants": 58,
+      "participants": 60,
       "isCtftime": true
     },
     {
@@ -223,7 +223,7 @@
       "format": "Jeopardy",
       "weight": 0,
       "location": "",
-      "description": "Entropy CTF is a Jeopardy-style, team-based Capture The Flag competition organized by Rare Byte Hub. It features challenges in web exploitation, cryptography, reverse engineering, forensics, miscellaneous and more, with difficulty levels ranging from beginner-friendly to advanced, so players of every skill level can take part.",
+      "description": "Entropy CTF is a Jeopardy-style, team-based Capture The Flag competition organized by Rare Byte Hub. It features challenges in web exploitation, cryptography, reverse engineering, forensics, miscellaneous and more, with difficulty levels ranging from beginner-friendly to advanced, so players of every skill level can take part.\r\n\r\nCTF Sponsors:\r\n- CyberDefenders: https://cyberdefenders.org/\r\n- Caido: https://caido.io\r\n- TrainSec: https://trainsec.net/\r\n- Knight Squad Academy: https://knightsquad.academy",
       "participants": 0,
       "isCtftime": true
     },
