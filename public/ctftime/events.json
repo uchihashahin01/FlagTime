@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:12:39.811Z",
+  "generatedAt": "2026-12-26T00:48:33.453Z",
   "source": "ctftime.org",
   "count": 37,
   "events": [
@@ -112,7 +112,7 @@
       "weight": 0,
       "location": "",
       "description": "Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year!\r\n\r\nidktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit.\r\n\r\nOVER $39,800 IN ESTIMATED PRIZE VALUE!\r\n\r\nCompete across a variety of cybersecurity categories, including:\r\n\r\n* Binary Exploitation\r\n* Reverse Engineering\r\n* Web\r\n* Cryptography\r\n* Forensics\r\n* OSINT\r\n* Programming (maybe)",
-      "participants": 190,
+      "participants": 197,
       "isCtftime": true
     },
     {
@@ -121,7 +121,7 @@
       "title": "BYPASS CTF 2026–27 Qualifiers",
       "start": "2026-12-26T05:00:00+00:00",
       "finish": "2026-12-27T17:00:00+00:00",
-      "url": "https://unstop.com/o/Yj1aRyi",
+      "url": "https://bypassctf.isdf.tech/",
       "ctftimeUrl": "https://ctftime.org/event/3548/",
       "logo": "https://ctftime.org//media/events/uploadedManual-6b1839b434816_2.png",
       "format": "Jeopardy",
@@ -176,7 +176,7 @@
       "weight": 0,
       "location": "",
       "description": "THE FINAL EXPLOIT CTF 2026\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n$5,000,000+ IN VOUCHERS & REWARDS\r\n\r\nAiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n• $5 MILLION+ in exclusive rewards.\r\n• 100+ global sponsors and industry leaders.\r\n• 48 hours of real-world cybersecurity challenges.\r\n• 70 teams advancing to the Grand Final in Jordan.\r\n• Exclusive rewards beyond the winning teams.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n100% FREE • ONLINE • WORLDWIDE\r\n\r\nDecember 29–31, 2026\r\n\r\nREGISTER NOW: https://voidteamjo.com/\r\n\r\nDiscord: https://discord.gg/teamvoid\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nDon't just compete. Make history.",
-      "participants": 85,
+      "participants": 86,
       "isCtftime": true
     },
     {
@@ -224,7 +224,7 @@
       "weight": 50,
       "location": "",
       "description": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc.\r\n\r\nLLM assistance will not be allowed.\r\n\r\nJoin the event discord server: https://discord.gg/4mQP8Tk3JE\r\n\r\nThank you to our generous sponsors, without whom we could not run this event:\r\n\r\nDataflow Security (dfsec) is a pioneering firm specializing in vulnerability research and exploit\r\ndevelopment. We are pleased to welcome dfsec back as a Gold Sponsor of UofTCTF 2027,\r\nsupporting us for the third year in a row.\r\nWebsite: https://dfsec.com\r\nCareer opportunities: https://dfsec.com/careers\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
-      "participants": 12,
+      "participants": 13,
       "isCtftime": true
     },
     {
@@ -512,7 +512,7 @@
       "weight": 25,
       "location": "",
       "description": "Null Origin: Beyond the Earth 2027 is CyberHx's International Cybersecurity Space Challenge: a free, online, 12-hour Jeopardy CTF built around space systems.\r\n\r\nChallenges: a space systems track (satellite communication, ground stations, navigation and telemetry) alongside web, cryptography, digital forensics, OSINT and pwn.\r\n\r\n- Free to play\r\n- Online, open to everyone from any country: students, professionals and security enthusiasts\r\n- Teams of 1 to 4 players\r\n- Start: Saturday 27 February 2027, 04:30 UTC (10:00 AM IST)\r\n- Duration: 12 hours\r\n\r\nRegister your team: https://cyberhx.com/beyond-the-earth?registrationform\r\n\r\nEvery registered team gets a verified mission boarding pass and its own referral link. The CTF platform link and the start announcement are sent to registered team captains by email.",
-      "participants": 35,
+      "participants": 37,
       "isCtftime": true
     },
     {
