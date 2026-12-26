@@ -1,40 +1,8 @@
 {
-  "generatedAt": "2026-12-26T00:48:33.453Z",
+  "generatedAt": "2026-12-26T09:19:58.498Z",
   "source": "ctftime.org",
-  "count": 37,
+  "count": 35,
   "events": [
-    {
-      "id": "ctftime-3520",
-      "ctftimeId": 3520,
-      "title": "Securinets CTF Finals 2026",
-      "start": "2026-12-19T08:00:00+00:00",
-      "finish": "2026-12-20T19:00:00+00:00",
-      "url": "https://ctf.securinets.tn/",
-      "ctftimeUrl": "https://ctftime.org/event/3520/",
-      "logo": "https://ctftime.org//media/events/logo_141.png",
-      "format": "Jeopardy",
-      "weight": 0,
-      "location": "INSAT University, Tunis, Tunisia",
-      "description": "Securinets CTF Finals 2026 is the on-site final of Securinets CTF, organized by Securinets INSAT, Tunisia's first cybersecurity association (founded in 2003). It takes place at INSAT, Tunis, on December 19–20, 2026.\r\n\r\n20 teams of 4 players qualified from Securinets CTF Quals 2026: the top 10 of the MENA bracket and the top 10 of the international bracket. The quals, held online on October 17–18, 2026, gathered 2,715 players in 1,072 teams from 88 countries.\r\n\r\nFormat: this year's finals come with a brand-new format. We are keeping the details under wraps for now, so stay tuned!\r\n\r\nSponsored by ITVT, Yogosha, Hex-Rays, VamiSec, Altered Security, CyberDefenders, Hackviser, No Starch Press, .xyz, Orange Tunisie, TryHackMe and Caido.\r\n\r\nMore information: https://ctf.securinets.tn",
-      "participants": 0,
-      "isCtftime": true
-    },
-    {
-      "id": "ctftime-3490",
-      "ctftimeId": 3490,
-      "title": "Cyber Ninja CTF 2026 - BLACKOUT",
-      "start": "2026-12-19T09:00:00+00:00",
-      "finish": "2026-12-20T09:00:00+00:00",
-      "url": "https://www.cyber-ninja-ctf.fr/",
-      "ctftimeUrl": "https://ctftime.org/event/3490/",
-      "logo": "https://ctftime.org//media/events/66a76ec5022678cdd16d2d5a_Design_sans_titre_14.png",
-      "format": "Jeopardy",
-      "weight": 0,
-      "location": "",
-      "description": "RÉSERVÉ UNIQUEMENT AUX LYCÉENS\r\n\r\n# Cyber Ninja CTF 2026 – BLACKOUT\r\n\r\nGardez Paris allumé !\r\n\r\nLe Cyber Ninja CTF revient pour sa 3e édition avec BLACKOUT, une compétition nationale de cybersécurité organisée par OTERIA Cyber School et destinée aux lycéens de toute la France.\r\n\r\nCette année, un mystérieux hacker surnommé « Lights-Out » menace les infrastructures critiques de Paris : métro, électricité, réseaux de communication et distribution d'eau.\r\n\r\nVotre mission : résoudre des challenges de cybersécurité, récupérer des flags, découvrir des indices cachés et arrêter Lights-Out avant que Paris ne soit plongé dans le noir.\r\n\r\n## Dates et déroulement\r\n\r\nQualifications en ligne\r\n- Début : samedi 19 décembre 2026 à 10h (heure de Paris)\r\n- Fin : dimanche 20 décembre 2026 à 10h (heure de Paris)\r\n- Durée : 24 heures\r\n- Format : Jeopardy\r\n- Participation : individuelle et gratuite\r\n\r\nFinale en présentiel\r\n- Date : samedi 16 janvier 2027\r\n- Lieu : campus OTERIA, région parisienne\r\n- Participants : les 80 meilleurs des qualifications éligibles\r\n- Invité spécial : V2F, youtubeur spécialisé en cybersécurité\r\n\r\n## Les challenges\r\n\r\nUne cinquantaine de flags répartis dans 9 catégories :\r\n\r\n- Web : exploitation de vulnérabilités Web\r\n- PWN : exploitation de programmes binaires\r\n- Reverse Engineering : rétro-ingénierie\r\n- Crypto : cryptographie\r\n- OSINT : recherche en sources ouvertes\r\n- DFIR : investigation numérique et réponse aux incidents\r\n- Hardware : sécurité matérielle\r\n- Programming : programmation\r\n- Misc : challenges divers\r\n\r\nTrois niveaux de difficulté sont proposés : débutant, intermédiaire et confirmé.\r\n\r\nAucune expérience préalable en cybersécurité n'est nécessaire pour participer.\r\n\r\n## Un scénario immersif : BLACKOUT\r\n\r\nPendant les qualifications, certains flags permettront de débloquer des éléments du dossier « Lights-Out » : messages interceptés, photographies, notes manuscrites et indices cachés.\r\n\r\nCes informations pourront aider les participants à progresser dans les challenges et à découvrir les prochaines cibles du hacker.\r\n\r\n## Deux classements selon l'utilisation de l'IA\r\n\r\nAu début de la compétition, chaque participant choisit son classement.\r\n\r\nClassement sans IA agentique :\r\nL'utilisation de l'IA comme assistant est autorisée, mais la résolution autonome des challenges par des agents IA est interdite. Seul ce classement permet de se qualifier pour la finale.\r\n\r\nClassement avec IA :\r\nLes outils d'intelligence artificielle, y compris les agents autonomes capables de résoudre entièrement des challenges, sont autorisés. Ce classement ne permet pas d'accéder à la finale.\r\n\r\n## La grande finale\r\n\r\nLes 80 meilleurs participants éligibles se retrouveront le 16 janvier 2027 sur le campus OTERIA pour une finale en présentiel.\r\n\r\nAu programme :\r\n- Des challenges inédits\r\n- Un challenge exclusif conçu par V2F\r\n- Une épreuve de sécurité matérielle\r\n- La révélation du top 5 à 17h30\r\n- La remise des récompenses\r\n\r\n## Qui peut participer ?\r\n\r\nLe Cyber Ninja CTF est exclusivement réservé aux lycéens.\r\n\r\n- Inscription entièrement gratuite\r\n- Participation à distance pour les qualifications\r\n- Ouvert aux débutants comme aux passionnés\r\n- Participation individuelle\r\n\r\n## Organisation\r\n\r\nLe Cyber Ninja CTF est organisé par OTERIA Cyber School, école spécialisée dans la cybersécurité.\r\n\r\nLes challenges sont conçus par des étudiants et anciens étudiants d'OTERIA.\r\n\r\nSite officiel :\r\nhttps://www.cyber-ninja-ctf.fr/\r\n\r\nInscription :\r\nhttps://www.cyber-ninja-ctf.fr/inscription\r\n\r\nPrêt à relever le défi ? Rejoins Cyber Ninja CTF 2026 et empêche le BLACKOUT !",
-      "participants": 0,
-      "isCtftime": true
-    },
     {
       "id": "ctftime-3472",
       "ctftimeId": 3472,
@@ -127,8 +95,8 @@
       "format": "Jeopardy",
       "weight": 0,
       "location": "",
-      "description": "BYPASS CTF 2026–27 is a cybersecurity Capture the Flag competition hosted by Army Institute of Technology (AIT), Pune, India.\r\n\r\nRound 1: Online qualifier — 36 hours, 26–27 December 2026. Worldwide online participation for solo competitors or teams of up to two. Jeopardy-style categories include web security, cryptography, digital forensics, steganography, reverse engineering, OSINT and miscellaneous challenges.\r\n\r\nThe top 30 teams qualify for the onsite grand finale at AIT Pune, on 23–24 January 2027, featuring workshops, networking and a live CTF competition. The published team guidelines require college students with a valid college ID; inter-college and inter-specialization teams are permitted.\r\n\r\nRegister on Unstop before 25 December 2026, 23:30 IST (18:00 UTC). Competition access details will be shared by email. See the official Unstop listing for the rulebook, eligibility, prizes and updates: https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647\r\n\r\nNo flag sharing or collusion is permitted. Participants must follow the organizers’ fair-play rules.\r\n\r\nWhatsapp: https://chat.whatsapp.com/GMFy9UkfbLkIEo87S003ap",
-      "participants": 37,
+      "description": "BYPASS CTF 2026–27 is a cybersecurity Capture the Flag competition hosted by Army Institute of Technology (AIT), Pune, India.\r\n\r\nRound 1: Online qualifier — 36 hours, 26–27 December 2026. Worldwide online participation for solo competitors or teams of up to two. Jeopardy-style categories include web security, cryptography, digital forensics, steganography, reverse engineering, OSINT and miscellaneous challenges.\r\n\r\nThe top 30 teams qualify for the onsite grand finale at AIT Pune, on 23–24 January 2027, featuring workshops, networking and a live CTF competition. Any one can take part in this CTF.\r\n\r\nRegister on Unstop before 25 December 2026, 23:30 IST (18:00 UTC). Competition access details will be shared by email. See the official Unstop listing for the rulebook, eligibility, prizes and updates: https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647\r\n\r\nNo flag sharing or collusion is permitted. Participants must follow the organizers’ fair-play rules.\r\n\r\nWhatsapp: https://chat.whatsapp.com/GMFy9UkfbLkIEo87S003ap",
+      "participants": 41,
       "isCtftime": true
     },
     {
@@ -144,7 +112,7 @@
       "weight": 0,
       "location": "",
       "description": "TODO\r\n\r\n---\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
-      "participants": 45,
+      "participants": 54,
       "isCtftime": true
     },
     {
@@ -176,7 +144,7 @@
       "weight": 0,
       "location": "",
       "description": "THE FINAL EXPLOIT CTF 2026\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n$5,000,000+ IN VOUCHERS & REWARDS\r\n\r\nAiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n• $5 MILLION+ in exclusive rewards.\r\n• 100+ global sponsors and industry leaders.\r\n• 48 hours of real-world cybersecurity challenges.\r\n• 70 teams advancing to the Grand Final in Jordan.\r\n• Exclusive rewards beyond the winning teams.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n100% FREE • ONLINE • WORLDWIDE\r\n\r\nDecember 29–31, 2026\r\n\r\nREGISTER NOW: https://voidteamjo.com/\r\n\r\nDiscord: https://discord.gg/teamvoid\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nDon't just compete. Make history.",
-      "participants": 86,
+      "participants": 89,
       "isCtftime": true
     },
     {
@@ -512,7 +480,7 @@
       "weight": 25,
       "location": "",
       "description": "Null Origin: Beyond the Earth 2027 is CyberHx's International Cybersecurity Space Challenge: a free, online, 12-hour Jeopardy CTF built around space systems.\r\n\r\nChallenges: a space systems track (satellite communication, ground stations, navigation and telemetry) alongside web, cryptography, digital forensics, OSINT and pwn.\r\n\r\n- Free to play\r\n- Online, open to everyone from any country: students, professionals and security enthusiasts\r\n- Teams of 1 to 4 players\r\n- Start: Saturday 27 February 2027, 04:30 UTC (10:00 AM IST)\r\n- Duration: 12 hours\r\n\r\nRegister your team: https://cyberhx.com/beyond-the-earth?registrationform\r\n\r\nEvery registered team gets a verified mission boarding pass and its own referral link. The CTF platform link and the start announcement are sent to registered team captains by email.",
-      "participants": 37,
+      "participants": 39,
       "isCtftime": true
     },
     {
