@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:30:44.136Z",
+  "generatedAt": "2026-12-27T19:22:13.151Z",
   "source": "ctftime.org",
   "count": 33,
   "events": [
@@ -80,7 +80,7 @@
       "weight": 0,
       "location": "",
       "description": "TODO\r\n\r\n---\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
-      "participants": 66,
+      "participants": 75,
       "isCtftime": true
     },
     {
@@ -95,7 +95,7 @@
       "format": "Jeopardy",
       "weight": 0,
       "location": "",
-      "description": "# AutoReply CTF 2026\r\n\r\nAutoReply CTF is a 24 - hour Jeopardy-style cybersecurity competition designed to challenge participants' technical skills, creativity, and problem-solving abilities through a variety of engaging challenges.\r\n\r\n**Challenge Categories:**\r\n\r\n- Web Exploitation\r\n- Digital Forensics (DFIR)\r\n- Reverse Engineering\r\n- Binary Exploitation (Pwn)\r\n- Cryptography\r\n- OSINT\r\n- Steganography\r\n- Miscellaneous\r\n\r\n**Competition Schedule:**\r\n\r\n- **Date:**  December 28, 2026\r\n- **Start Time:** 12:00 PM (GMT+3)\r\n- **End Time:** December 29, 2026 12:00 PM (GMT+3)\r\n- **Duration:** 24 Hours\r\n\r\n\r\nGet ready to hack, investigate, decode, and conquer the leaderboard.\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship\r\n\r\n**Happy Hacking & Good Luck!**\r\n\r\nDiscord Server : https://discord.gg/2PG6wQXZS",
+      "description": "# AutoReply CTF 2026\r\n\r\nAutoReply CTF is a 24 - hour Jeopardy-style cybersecurity competition designed to challenge participants' technical skills, creativity, and problem-solving abilities through a variety of engaging challenges.\r\n\r\n**Challenge Categories:**\r\n\r\n- Web Exploitation\r\n- Digital Forensics (DFIR)\r\n- Reverse Engineering\r\n- Binary Exploitation (Pwn)\r\n- Cryptography\r\n- OSINT\r\n- Steganography\r\n- Miscellaneous\r\n\r\n**Competition Schedule:**\r\n\r\n- **Date:**  December 28, 2026\r\n- **Start Time:** 12:00 PM (GMT+3)\r\n- **End Time:** December 29, 2026 12:00 PM (GMT+3)\r\n- **Duration:** 24 Hours\r\n\r\n\r\nGet ready to hack, investigate, decode, and conquer the leaderboard.\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship\r\n\r\n**Happy Hacking & Good Luck!**\r\n\r\nDiscord Server : https://discord.gg/VV4Ku2qsbT",
       "participants": 0,
       "isCtftime": true
     },
@@ -112,7 +112,7 @@
       "weight": 0,
       "location": "",
       "description": "THE FINAL EXPLOIT CTF 2026\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n$5,000,000+ IN VOUCHERS & REWARDS\r\n\r\nAiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n• $5 MILLION+ in exclusive rewards.\r\n• 100+ global sponsors and industry leaders.\r\n• 48 hours of real-world cybersecurity challenges.\r\n• 70 teams advancing to the Grand Final in Jordan.\r\n• Exclusive rewards beyond the winning teams.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n100% FREE • ONLINE • WORLDWIDE\r\n\r\nDecember 29–31, 2026\r\n\r\nREGISTER NOW: https://voidteamjo.com/\r\n\r\nDiscord: https://discord.gg/teamvoid\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nDon't just compete. Make history.",
-      "participants": 97,
+      "participants": 100,
       "isCtftime": true
     },
     {
@@ -144,7 +144,7 @@
       "weight": 25,
       "location": "",
       "description": "GaianSpace CTF, hosted by GaianSpace!\r\nChallenges to secure ground and space systems through Web, Pwn, Forensics, Reverse, Network, Crypto and more.\r\nVaried difficulties ensure fun for all skill levels. Hack the cosmos with us!\r\n\r\nLocation: Online\r\nEvent format: Jeopardy\r\n\r\nEvent start datetime: 2027.01.02 6:00pm (UTC)\r\nEvent finish datetime: 2027.01.03 6:00pm (UTC)\r\nDuration: 24 hours\r\n\r\nPrizes: 1st Place, 2nd Place, 3rd Place, Write-up Prizes",
-      "participants": 17,
+      "participants": 21,
       "isCtftime": true
     },
     {
@@ -448,7 +448,7 @@
       "weight": 25,
       "location": "",
       "description": "Null Origin: Beyond the Earth 2027 is CyberHx's International Cybersecurity Space Challenge: a free, online, 12-hour Jeopardy CTF built around space systems.\r\n\r\nChallenges: a space systems track (satellite communication, ground stations, navigation and telemetry) alongside web, cryptography, digital forensics, OSINT and pwn.\r\n\r\n- Free to play\r\n- Online, open to everyone from any country: students, professionals and security enthusiasts\r\n- Teams of 1 to 4 players\r\n- Start: Saturday 27 February 2027, 04:30 UTC (10:00 AM IST)\r\n- Duration: 12 hours\r\n\r\nRegister your team: https://cyberhx.com/beyond-the-earth?registrationform\r\n\r\nEvery registered team gets a verified mission boarding pass and its own referral link. The CTF platform link and the start announcement are sent to registered team captains by email.",
-      "participants": 43,
+      "participants": 44,
       "isCtftime": true
     },
     {
