@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:22:13.151Z",
+  "generatedAt": "2026-12-28T00:29:58.677Z",
   "source": "ctftime.org",
   "count": 33,
   "events": [
@@ -144,7 +144,7 @@
       "weight": 25,
       "location": "",
       "description": "GaianSpace CTF, hosted by GaianSpace!\r\nChallenges to secure ground and space systems through Web, Pwn, Forensics, Reverse, Network, Crypto and more.\r\nVaried difficulties ensure fun for all skill levels. Hack the cosmos with us!\r\n\r\nLocation: Online\r\nEvent format: Jeopardy\r\n\r\nEvent start datetime: 2027.01.02 6:00pm (UTC)\r\nEvent finish datetime: 2027.01.03 6:00pm (UTC)\r\nDuration: 24 hours\r\n\r\nPrizes: 1st Place, 2nd Place, 3rd Place, Write-up Prizes",
-      "participants": 21,
+      "participants": 22,
       "isCtftime": true
     },
     {
@@ -448,7 +448,7 @@
       "weight": 25,
       "location": "",
       "description": "Null Origin: Beyond the Earth 2027 is CyberHx's International Cybersecurity Space Challenge: a free, online, 12-hour Jeopardy CTF built around space systems.\r\n\r\nChallenges: a space systems track (satellite communication, ground stations, navigation and telemetry) alongside web, cryptography, digital forensics, OSINT and pwn.\r\n\r\n- Free to play\r\n- Online, open to everyone from any country: students, professionals and security enthusiasts\r\n- Teams of 1 to 4 players\r\n- Start: Saturday 27 February 2027, 04:30 UTC (10:00 AM IST)\r\n- Duration: 12 hours\r\n\r\nRegister your team: https://cyberhx.com/beyond-the-earth?registrationform\r\n\r\nEvery registered team gets a verified mission boarding pass and its own referral link. The CTF platform link and the start announcement are sent to registered team captains by email.",
-      "participants": 44,
+      "participants": 45,
       "isCtftime": true
     },
     {
