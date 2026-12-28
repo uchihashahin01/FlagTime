@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:29:58.677Z",
+  "generatedAt": "2026-12-28T10:44:07.252Z",
   "source": "ctftime.org",
   "count": 33,
   "events": [
@@ -112,7 +112,7 @@
       "weight": 0,
       "location": "",
       "description": "THE FINAL EXPLOIT CTF 2026\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n$5,000,000+ IN VOUCHERS & REWARDS\r\n\r\nAiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n• $5 MILLION+ in exclusive rewards.\r\n• 100+ global sponsors and industry leaders.\r\n• 48 hours of real-world cybersecurity challenges.\r\n• 70 teams advancing to the Grand Final in Jordan.\r\n• Exclusive rewards beyond the winning teams.\r\n\r\n━━━━━━━━━━━━━━━━━━━━━━━━\r\n\r\n100% FREE • ONLINE • WORLDWIDE\r\n\r\nDecember 29–31, 2026\r\n\r\nREGISTER NOW: https://voidteamjo.com/\r\n\r\nDiscord: https://discord.gg/teamvoid\r\n\r\nONE LAST FLAG. ONE FINAL EXPLOIT.\r\n\r\nDon't just compete. Make history.",
-      "participants": 100,
+      "participants": 105,
       "isCtftime": true
     },
     {
@@ -128,7 +128,7 @@
       "weight": 0,
       "location": "Tunisia, Sousse",
       "description": "REDROOM is a 21-hour, on-site, team-based cybersecurity competition held on 30–31 January 2027 at Annexe ISITCom, Hammam Sousse, Tunisia. Teams of three participants compete through offensive and defensive cybersecurity challenges.\r\n\r\nThe competition features Attack & Defence, where teams protect their own server instances while attacking opponents' infrastructure, and King of the Hill, where teams compete to gain and maintain control of a shared machine. Additional activities include an Escape Room and an Alternate Reality Game (ARG), involving technical challenges, investigation and problem-solving.\r\n\r\nThe competition is organized by Securinets ISITCom.",
-      "participants": 1,
+      "participants": 2,
       "isCtftime": true
     },
     {
@@ -144,7 +144,7 @@
       "weight": 25,
       "location": "",
       "description": "GaianSpace CTF, hosted by GaianSpace!\r\nChallenges to secure ground and space systems through Web, Pwn, Forensics, Reverse, Network, Crypto and more.\r\nVaried difficulties ensure fun for all skill levels. Hack the cosmos with us!\r\n\r\nLocation: Online\r\nEvent format: Jeopardy\r\n\r\nEvent start datetime: 2027.01.02 6:00pm (UTC)\r\nEvent finish datetime: 2027.01.03 6:00pm (UTC)\r\nDuration: 24 hours\r\n\r\nPrizes: 1st Place, 2nd Place, 3rd Place, Write-up Prizes",
-      "participants": 22,
+      "participants": 23,
       "isCtftime": true
     },
     {
@@ -160,7 +160,7 @@
       "weight": 50,
       "location": "",
       "description": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc.\r\n\r\nLLM assistance will not be allowed.\r\n\r\nJoin the event discord server: https://discord.gg/4mQP8Tk3JE\r\n\r\nThank you to our generous sponsors, without whom we could not run this event:\r\n\r\nDataflow Security (dfsec) is a pioneering firm specializing in vulnerability research and exploit\r\ndevelopment. We are pleased to welcome dfsec back as a Gold Sponsor of UofTCTF 2027,\r\nsupporting us for the third year in a row.\r\nWebsite: https://dfsec.com\r\nCareer opportunities: https://dfsec.com/careers\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
-      "participants": 13,
+      "participants": 18,
       "isCtftime": true
     },
     {
@@ -176,7 +176,7 @@
       "weight": 29.68,
       "location": "",
       "description": "The New Year's CTF 2027, organized by the Beavers0 team from Grodno State University in Belarus, is a competition that has already become a tradition for many.\r\n\r\nThis year, for the first time, the competition will consist of two stages: the Jeopardy CTF (qualifying stage) and an offline incident response competition (final stage).\r\n\r\nThe qualifying stage will include: Cryptography, Web, Reverse, OSINT, Forensics, Steganography and PWN.\r\n\r\nTeams of 1 to 5 people are eligible to participate.\r\n\r\nPlease register at our website\r\nhttp://ctf-spcs.mf.grsu.by\r\n",
-      "participants": 5,
+      "participants": 6,
       "isCtftime": true
     },
     {
@@ -192,7 +192,7 @@
       "weight": 0,
       "location": "",
       "description": "JordanSec CTF 2027 | Online Qualifiers\r\n\r\nGet ready for JordanSec CTF, an international cybersecurity competition organized by JordanSec, Jordan's #1 cybersecurity team.\r\n\r\nExperience challenging real-world scenarios, realistic attack simulations, and advanced challenges designed to push your skills to the limit.\r\n\r\nCompete against teams worldwide for massive cash prizes and valuable physical rewards.\r\n\r\nThe top teams from the online qualifiers will advance to the on-site Grand Finals in Jordan.\r\n\r\nReal Scenarios. Real Challenges. Real Competition.\r\n\r\nEvent Url : https://labs.rsec.uk/events/jordansec-ctf\r\n\r\nTeam website : https://jordansec.org",
-      "participants": 7,
+      "participants": 8,
       "isCtftime": true
     },
     {
@@ -208,7 +208,7 @@
       "weight": 0,
       "location": "",
       "description": "Entropy CTF is a Jeopardy-style, team-based Capture The Flag competition organized by Rare Byte Hub. It features challenges in web exploitation, cryptography, reverse engineering, forensics, miscellaneous and more, with difficulty levels ranging from beginner-friendly to advanced, so players of every skill level can take part.\r\n\r\n━━━ CTF SPONSORS ━━━\r\n\r\n» CyberDefenders\r\n» Caido\r\n» TrainSec\r\n» Knight Squad Academy\r\n\r\n━━━━━━━━━━━━━━━━━━━━",
-      "participants": 0,
+      "participants": 1,
       "isCtftime": true
     },
     {
@@ -224,7 +224,7 @@
       "weight": 0,
       "location": "France, Dijon",
       "description": "Black Owl is a 4-hour onsite Jeopardy CTF organized by Polybreach, the cybersecurity student association of Polytech Dijon (France). The 2027 edition is the third one and welcomes 250 players in teams of 4.\r\n\r\nTwo tracks are available: Beginner and Advanced. Challenges cover web, crypto, forensics, reverse engineering, pwn and, new this year, a dedicated hardware category with its own prize. The competition runs on the Root-Me PRO platform.\r\n\r\nThe day starts with talks in the morning, followed by the CTF from 13:30 to 17:30 (Paris time). The scoreboard is anonymized and frozen during the last hour, then revealed at the closing ceremony.\r\n\r\nParticipation is onsite only, in Dijon. Registration is per team on the official website.\r\n\r\nA special thank you to our sponsors and partners\r\nWe would like to express our sincere gratitude to all our sponsors and partners for their trust, generosity, and commitment to the cybersecurity community. Their invaluable support makes Black Owl 2027 possible and allows us to offer an unforgettable experience to all participants.\r\n\r\nA special thank you to:\r\n- Polytech Dijon\r\n- Les Moulins du Dev\r\n- IT-Gnosis\r\n- Root-Me PRO\r\n- Thunot Conseils\r\n- N-CyberExpertise\r\n- LCL\r\n- Emblem Dijon\r\n- o2switch\r\n- S.T. Dupont\r\n- Crous Bourgogne-Franche-Comté\r\n\r\nThanks to their support, we are able to bring together students, cybersecurity enthusiasts, and professionals for a day of learning, networking, and competition.",
-      "participants": 1,
+      "participants": 2,
       "isCtftime": true
     },
     {
@@ -272,7 +272,7 @@
       "weight": 0,
       "location": "",
       "description": "LNMHacks CTF is a Capture The Flag cybersecurity competition organized as part of LNMHacks, bringing together cybersecurity enthusiasts, ethical hackers, and aspiring security researchers to test their skills through hands-on challenges.\r\n\r\nThe competition will feature challenges across multiple domains, including Web Exploitation, Binary Exploitation (Pwn), Reverse Engineering, Cryptography, Digital Forensics, OSINT, and Miscellaneous. We will also introduce Web3 and Blockchain Security challenges, giving participants an opportunity to explore emerging vulnerabilities and security concepts in decentralized technologies.\r\n\r\nWhether you're a beginner exploring cybersecurity or an experienced CTF player, LNMHacks CTF offers an exciting platform to learn, compete, collaborate, and showcase your problem-solving skills.\r\n\r\nParticipants will compete for exciting prizes, recognition, and an opportunity to connect with the cybersecurity community.\r\n\r\nPowered by our sponsors and partners, who support us in promoting cybersecurity education, practical learning, and the next generation of security professionals.\r\n\r\nGet ready to hack, learn, and conquer. See you at LNMHacks CTF!",
-      "participants": 0,
+      "participants": 2,
       "isCtftime": true
     },
     {
@@ -336,7 +336,7 @@
       "weight": 0,
       "location": "",
       "description": "Heads up: the CTF starts at 20:00 Paris time (19:00 UTC).\r\nJoin our Discord: https://discord.gg/Wq6qsWnFfA\r\n\r\nHackDay is a French cybersecurity CTF for students, organised for the 6th year by ESIEESPACE, the student association of ESIEE Paris.\r\n\r\nOnline qualifications: from Friday 29 January 2027, 20:00, to Sunday 31 January 2027, 20:00 (Paris time).\r\nRegistration opens soon on https://hackday.fr/\r\n\r\nThe 25 best teams will be invited to the on-site final at ESIEE Paris (Noisy-le-Grand, France) on 12-13 March 2027.\r\n\r\nCategories: Crypto, Forensics, Hardware, Web, Pwn, Reverse, Steganography, OSINT and more.\r\n\r\nPrizes worth €7,000 for the finalists, including cash prizes and professional certifications.",
-      "participants": 1,
+      "participants": 2,
       "isCtftime": true
     },
     {
