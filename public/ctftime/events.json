@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:41:03.039Z",
+  "generatedAt": "2026-12-30T04:36:33.506Z",
   "source": "ctftime.org",
   "count": 33,
   "events": [
@@ -128,7 +128,7 @@
       "weight": 0,
       "location": "Tunisia, Sousse",
       "description": "REDROOM is a 21-hour, on-site, team-based cybersecurity competition held on 30–31 January 2027 at Annexe ISITCom, Hammam Sousse, Tunisia. Teams of three participants compete through offensive and defensive cybersecurity challenges.\r\n\r\nThe competition features Attack & Defence, where teams protect their own server instances while attacking opponents' infrastructure, and King of the Hill, where teams compete to gain and maintain control of a shared machine. Additional activities include an Escape Room and an Alternate Reality Game (ARG), involving technical challenges, investigation and problem-solving.\r\n\r\nThe competition is organized by Securinets ISITCom.",
-      "participants": 12,
+      "participants": 13,
       "isCtftime": true
     },
     {
@@ -144,7 +144,7 @@
       "weight": 25,
       "location": "",
       "description": "GaianSpace CTF, hosted by GaianSpace!\r\nChallenges to secure ground and space systems through Web, Pwn, Forensics, Reverse, Network, Crypto and more.\r\nVaried difficulties ensure fun for all skill levels. Hack the cosmos with us!\r\n\r\nLocation: Online\r\nEvent format: Jeopardy\r\n\r\nEvent start datetime: 2027.01.02 6:00pm (UTC)\r\nEvent finish datetime: 2027.01.03 6:00pm (UTC)\r\nDuration: 24 hours\r\n\r\nPrizes: 1st Place, 2nd Place, 3rd Place, Write-up Prizes",
-      "participants": 32,
+      "participants": 34,
       "isCtftime": true
     },
     {
@@ -176,7 +176,7 @@
       "weight": 29.68,
       "location": "",
       "description": "The New Year's CTF 2027, organized by the Beavers0 team from Grodno State University in Belarus, is a competition that has already become a tradition for many.\r\n\r\nThis year, for the first time, the competition will consist of two stages: the Jeopardy CTF (qualifying stage) and an offline incident response competition (final stage).\r\n\r\nThe qualifying stage will include: Cryptography, Web, Reverse, OSINT, Forensics, Steganography and PWN.\r\n\r\nTeams of 1 to 5 people are eligible to participate.\r\n\r\nPlease register at our website\r\nhttp://ctf-spcs.mf.grsu.by\r\n",
-      "participants": 12,
+      "participants": 14,
       "isCtftime": true
     },
     {
@@ -192,7 +192,7 @@
       "weight": 0,
       "location": "",
       "description": "JordanSec CTF 2027 | Online Qualifiers\r\n\r\nGet ready for JordanSec CTF, an international cybersecurity competition organized by JordanSec, Jordan's #1 cybersecurity team.\r\n\r\nExperience challenging real-world scenarios, realistic attack simulations, and advanced challenges designed to push your skills to the limit.\r\n\r\nCompete against teams worldwide for massive cash prizes and valuable physical rewards.\r\n\r\nThe top teams from the online qualifiers will advance to the on-site Grand Finals in Jordan.\r\n\r\nReal Scenarios. Real Challenges. Real Competition.\r\n\r\nEvent Url : https://labs.rsec.uk/events/jordansec-ctf\r\n\r\nTeam website : https://jordansec.org",
-      "participants": 10,
+      "participants": 11,
       "isCtftime": true
     },
     {
@@ -383,7 +383,7 @@
       "format": "Jeopardy",
       "weight": 0,
       "location": "",
-      "description": "HackYCTF is not a beginner friendly CTF. It is designed for experienced & skilled players to enhance their skills. \r\n\r\nAs so, AI/LLMs of any kind is banned with our own anti-cheat measures, and any decision (e.g. bans) from the organiser is final.\r\n\r\nThere are a few easy challenges to get you started, but most of the board is medium, hard and insane challenges.\r\n\r\n\r\nDivisions\r\nHigh School is for current year high-school students in Australia and New Zealand. Register with your school email address. Accounts without a school email will be moved to Open.\r\n\r\nOpen is for everyone else.\r\n\r\n\r\nDifficulty\r\n3 easy, 11 medium, 13 hard, and 3 insane challenges. \r\n\r\n\r\nCategories\r\nWeb, crypto, forensics, reverse engineering, steganography, OSINT, and miscellaneous.\r\n\r\nChallenges are released in waves.\r\n\r\n\r\n\r\nDisclaimer\r\nWe are not associated to the hackysecurity organisation in any way.\r\n\r\nThe name \"HACKYCTF\" originates from our ctf creator HackYC's name. \r\nHackYCTF is not a typo :)\r\n\r\n\r\nJoin our discord server: https://discord.gg/GuetRwe9nd",
+      "description": "HackYCTF is not a beginner friendly CTF. It is designed for experienced & skilled players to enhance their skills. \r\n\r\nAs such, AI/LLMs of any kind is banned with our own anti-cheat measures, and any decision (e.g. bans) from the organiser is final.\r\n\r\nThere are a few easy challenges to get you started, but most of the board is medium, hard and insane challenges.\r\n\r\n\r\nDivisions\r\nHigh School is for current year high-school students in Australia and New Zealand. Register with your school email address. Accounts without a school email will be moved to Open.\r\n\r\nOpen is for everyone else.\r\n\r\n\r\nDifficulty\r\n3 easy, 11 medium, 13 hard, and 3 insane challenges. \r\n\r\n\r\nCategories\r\nWeb, crypto, forensics, reverse engineering, steganography, OSINT, and miscellaneous.\r\n\r\nChallenges are released in waves.\r\n\r\n\r\n\r\nDisclaimer\r\nWe are not associated with the hackysecurity organisation in any way.\r\n\r\nThe name \"HACKYCTF\" originates from our ctf creator HackYC's name. \r\nHackYCTF is not a typo :)\r\n\r\n\r\nJoin our discord server: https://discord.gg/GuetRwe9nd",
       "participants": 0,
       "isCtftime": true
     },
