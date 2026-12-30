@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:31:51.195Z",
+  "generatedAt": "2026-12-30T20:59:46.297Z",
   "source": "ctftime.org",
   "count": 33,
   "events": [
@@ -144,7 +144,7 @@
       "weight": 25,
       "location": "",
       "description": "GaianSpace CTF, hosted by GaianSpace!\r\nChallenges to secure ground and space systems through Web, Pwn, Forensics, Reverse, Network, Crypto and more.\r\nVaried difficulties ensure fun for all skill levels. Hack the cosmos with us!\r\n\r\nLocation: Online\r\nEvent format: Jeopardy\r\n\r\nEvent start datetime: 2027.01.02 6:00pm (UTC)\r\nEvent finish datetime: 2027.01.03 6:00pm (UTC)\r\nDuration: 24 hours\r\n\r\nPrizes: 1st Place, 2nd Place, 3rd Place, Write-up Prizes",
-      "participants": 37,
+      "participants": 39,
       "isCtftime": true
     },
     {
@@ -160,7 +160,7 @@
       "weight": 50,
       "location": "",
       "description": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc.\r\n\r\nLLM assistance will not be allowed.\r\n\r\nJoin the event discord server: https://discord.gg/4mQP8Tk3JE\r\n\r\nThank you to our generous sponsors, without whom we could not run this event:\r\n\r\nDataflow Security (dfsec) is a pioneering firm specializing in vulnerability research and exploit\r\ndevelopment. We are pleased to welcome dfsec back as a Gold Sponsor of UofTCTF 2027,\r\nsupporting us for the third year in a row.\r\nWebsite: https://dfsec.com\r\nCareer opportunities: https://dfsec.com/careers\r\n\r\nInfra sponsored by goo.gle/ctfsponsorship",
-      "participants": 29,
+      "participants": 31,
       "isCtftime": true
     },
     {
@@ -208,7 +208,7 @@
       "weight": 0,
       "location": "",
       "description": "Entropy CTF is a Jeopardy-style, team-based Capture The Flag competition organized by Rare Byte Hub. It features challenges in web exploitation, cryptography, reverse engineering, forensics, miscellaneous and more, with difficulty levels ranging from beginner-friendly to advanced, so players of every skill level can take part.\r\n\r\n━━━ CTF SPONSORS ━━━\r\n\r\n» CyberDefenders\r\n» Caido\r\n» TrainSec\r\n» Knight Squad Academy\r\n\r\n━━━━━━━━━━━━━━━━━━━━",
-      "participants": 1,
+      "participants": 2,
       "isCtftime": true
     },
     {
