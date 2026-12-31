@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:59:46.297Z",
+  "generatedAt": "2026-12-31T01:34:35.327Z",
   "source": "ctftime.org",
   "count": 33,
   "events": [
@@ -208,7 +208,7 @@
       "weight": 0,
       "location": "",
       "description": "Entropy CTF is a Jeopardy-style, team-based Capture The Flag competition organized by Rare Byte Hub. It features challenges in web exploitation, cryptography, reverse engineering, forensics, miscellaneous and more, with difficulty levels ranging from beginner-friendly to advanced, so players of every skill level can take part.\r\n\r\n━━━ CTF SPONSORS ━━━\r\n\r\n» CyberDefenders\r\n» Caido\r\n» TrainSec\r\n» Knight Squad Academy\r\n\r\n━━━━━━━━━━━━━━━━━━━━",
-      "participants": 2,
+      "participants": 3,
       "isCtftime": true
     },
     {
@@ -240,7 +240,7 @@
       "weight": 27.68,
       "location": "",
       "description": "KnightCTF 2027 is an international Jeopardy-style Capture The Flag (CTF) competition organized by Knight Squad from Bangladesh.\r\n\r\nThe competition is designed for cybersecurity enthusiasts, students, professionals, and CTF players of all skill levels. Participants will face a variety of challenges across categories such as Web Exploitation, Cryptography, Reverse Engineering, Binary Exploitation (Pwn), Digital Forensics, and more.",
-      "participants": 2,
+      "participants": 3,
       "isCtftime": true
     },
     {
